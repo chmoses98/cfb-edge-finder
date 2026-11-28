@@ -4,21 +4,21 @@
  "capture_health": {
   "by_outcome": {
    "NO_MARKET": 490,
-   "OK": 3896,
+   "OK": 3899,
    "REQUEST_FAILED": 1
   },
   "in_window_by_outcome": {
    "NO_MARKET": 392,
-   "OK": 3121,
+   "OK": 3124,
    "REQUEST_FAILED": 1
   },
   "last_cycle_errors": [],
-  "spread_attempts": 4387,
-  "spread_attempts_in_window": 3514,
+  "spread_attempts": 4390,
+  "spread_attempts_in_window": 3517,
   "system_failures": 82
  },
  "kind": "PROSPECTIVE research state only: no recommendation, no sizing, not read by SIFT.",
- "last_ledger_row_at": "2026-11-28T21:11:48Z",
+ "last_ledger_row_at": "2026-11-28T21:16:48Z",
  "never_emitted": [
   "EDGE_CONFIRMED"
  ],
@@ -43,8 +43,8 @@
     "NO_SPREAD_LADDER_IN_WINDOW": 35
    },
    "next_read": {
-    "at_n": 100,
-    "remaining": 2,
+    "at_n": 200,
+    "remaining": 100,
     "state": "INTERIM"
    },
    "observation_reasons": {
@@ -57,57 +57,57 @@
     "EXCLUDED_PROTOCOL": 743,
     "PENDING": 146
    },
-   "settlement_pending": 8,
+   "settlement_pending": 6,
    "summary": {
     "ats_like": {
      "losses": 50,
      "pushes": 1,
-     "rate": 0.4845360824742268,
+     "rate": 0.494949494949495,
      "rate_ci95": [
-      0.3875815952518113,
-      0.5826687359603313
+      0.39850799791397756,
+      0.5917682971574147
      ],
-     "wins": 47
+     "wins": 49
     },
     "economics": {
-     "fee_adjusted_pnl": -3.38,
-     "hits": 48,
-     "mean_price": 0.5042857142857142,
-     "n": 98,
+     "fee_adjusted_pnl": -2.45,
+     "hits": 50,
+     "mean_price": 0.5045,
+     "n": 100,
      "roi_ci95_bootstrap": [
-      -0.25796467245537175,
-      0.12731902571867337
+      -0.23474999966156865,
+      0.1428571428571428
      ],
-     "roi_on_outlay": -0.06578435188789415,
+     "roi_on_outlay": -0.04671115347950432,
      "unavailable": 0
     },
     "home_away": {
-     "away": 54,
-     "home": 44
+     "away": 55,
+     "home": 45
     },
-    "n": 98,
-    "outright_win_rate": 0.6530612244897959,
+    "n": 100,
+    "outright_win_rate": 0.66,
     "residual": {
      "ci95_bootstrap": [
-      -2.224832602040816,
-      4.017695943877552
+      -2.10180325,
+      4.232002550000001
      ],
-     "mean": 0.8016397959183672,
-     "median": -0.0868,
-     "positive_rate": 0.47959183673469385,
+     "mean": 0.9766069999999998,
+     "median": -0.03125,
+     "positive_rate": 0.49,
      "positive_rate_ci95": [
-      0.3833313279110928,
-      0.5773919369918329
+      0.3942199893044113,
+      0.5865198806597283
      ],
      "quantiles": {
-      "10": -19.56666,
-      "25": -10.14065,
-      "75": 10.7924,
-      "90": 19.937469999999998
+      "10": -19.52222,
+      "25": -10.08855,
+      "75": 10.5022,
+      "90": 19.88389
      },
-     "sd": 15.933874601937083
+     "sd": 15.820106808500844
     },
-    "verdict": "EARLY_READ"
+    "verdict": "INTERIM"
    }
   },
   "CFB-PROS-002": {

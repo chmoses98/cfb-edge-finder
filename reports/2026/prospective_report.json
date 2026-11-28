@@ -1,37 +1,36 @@
 {
  "capture_health": {
   "expected_games": 60,
-  "game_winner_markets_found": 48,
+  "game_winner_markets_found": 47,
   "market_absent": 0,
   "not_tracked": 0,
   "orientation_failures": 1,
-  "pending": 12,
+  "pending": 10,
   "price_1_00": 0,
-  "primary_window_coverage": 0.9792,
+  "primary_window_coverage": 0.98,
   "statuses": {
-   "CAPTURE_OK": 47,
-   "CAPTURE_PENDING": 12,
+   "CAPTURE_OK": 49,
+   "CAPTURE_PENDING": 10,
    "ORIENTATION_FAILURE": 1
   },
   "system_failures": 0,
   "unexecutable": 0,
-  "valid_primary_captures": 47,
+  "valid_primary_captures": 49,
   "window": {
    "from": "2026-11-28T17:00:00Z",
    "horizon_hours": 36.0
   },
-  "windows_closed": 48
+  "windows_closed": 50
  },
  "population": {
   "awaiting_kickoff": {
-   "AWAY_CONTROL_MODERATE": 1,
    "AWAY_CONTROL_STRONG": 1,
    "HOME_CONTROL_MODERATE": 1,
    "NO_CONTROL": 1
   },
   "by_strength": {
    "MODERATE": 67,
-   "NO_CONTROL": 177,
+   "NO_CONTROL": 178,
    "STRONG": 60
   },
   "by_tier": {
@@ -39,9 +38,9 @@
    "AWAY_CONTROL_STRONG": 24,
    "HOME_CONTROL_MODERATE": 38,
    "HOME_CONTROL_STRONG": 36,
-   "NO_CONTROL": 177
+   "NO_CONTROL": 178
   },
-  "final_pregame_games": 304,
+  "final_pregame_games": 305,
   "missing_final_pregame": [
    {
     "event_id": "401856823",
@@ -3117,7 +3116,7 @@
  },
  "summary": {
   "H1": {
-   "break_even": 0.7411,
+   "break_even": 0.7385,
    "checkpoint": {
     "next": null,
     "next_at_n": null,
@@ -3128,41 +3127,41 @@
     "healthy": true,
     "pipeline_coverage": 1.0,
     "statuses": {
-     "CAPTURE_OK": 54
+     "CAPTURE_OK": 55
     }
    },
-   "fee_adjusted_pnl": -2.02,
+   "fee_adjusted_pnl": -2.62,
    "football": {
-    "n": 54,
+    "n": 55,
     "wilson95": [
-     0.5717,
-     0.8086
+     0.5597,
+     0.7972
     ],
-    "win_rate": 0.7037,
+    "win_rate": 0.6909,
     "wins": 38
    },
    "id": "H1_MODERATE_CONTROL_PRIMARY_ROI",
-   "losses": 16,
-   "mean_entry": 0.7231,
-   "n": 54,
-   "roi": -0.0505,
+   "losses": 17,
+   "mean_entry": 0.7205,
+   "n": 55,
+   "roi": -0.0645,
    "roi_ci95": [
-    -0.2073,
-    0.0933
+    -0.2231,
+    0.0825
    ],
    "slices": {
     "AWAY_CONTROL_MODERATE": {
-     "break_even": 0.6933,
-     "fee_adjusted_pnl": -2.56,
-     "losses": 9,
-     "mean_entry": 0.6743,
-     "n": 21,
-     "roi": -0.1758,
+     "break_even": 0.6891,
+     "fee_adjusted_pnl": -3.16,
+     "losses": 10,
+     "mean_entry": 0.67,
+     "n": 22,
+     "roi": -0.2084,
      "roi_ci95": [
-      -0.4695,
-      0.1266
+      -0.5122,
+      0.0796
      ],
-     "win_rate": 0.5714,
+     "win_rate": 0.5455,
      "wins": 12
     },
     "HOME_CONTROL_MODERATE": {
@@ -3181,31 +3180,31 @@
     }
    },
    "weeks": 15,
-   "win_rate": 0.7037,
+   "win_rate": 0.6909,
    "wins": 38
   },
   "H2": {
-   "break_even": 0.7559,
+   "break_even": 0.7583,
    "checkpoint": {
     "next": "INTERIM_RESEARCH_READ",
     "next_at_n": 20,
     "reached": "EARLY_READ_ONLY",
     "reached_at_n": 10
    },
-   "fee_adjusted_pnl": -2.85,
+   "fee_adjusted_pnl": -2.65,
    "id": "H2_STRONG_CONTROL_BELOW_85_UNDERPERFORMS",
    "losses": 7,
-   "mean_entry": 0.7371,
-   "n": 17,
-   "realized_minus_break_even": -0.1677,
-   "roi": -0.2218,
+   "mean_entry": 0.7394,
+   "n": 18,
+   "realized_minus_break_even": -0.1472,
+   "roi": -0.1941,
    "roi_ci95": [
-    -0.5223,
-    0.0542
+    -0.4788,
+    0.0684
    ],
    "underperforming_so_far": true,
-   "win_rate": 0.5882,
-   "wins": 10
+   "win_rate": 0.6111,
+   "wins": 11
   },
   "moderate_status": {
    "capture_coverage_healthy": true,
@@ -3216,29 +3215,29 @@
    "source": "AUTOMATIC_GATE",
    "status": "REVIEW_REQUIRED"
   },
-  "settled_rows": 103,
+  "settled_rows": 107,
   "strong": {
-   "break_even": 0.857,
-   "fee_adjusted_pnl": -7.28,
+   "break_even": 0.8602,
+   "fee_adjusted_pnl": -7.01,
    "football": {
-    "n": 49,
+    "n": 52,
     "wilson95": [
-     0.5759,
-     0.8215
+     0.5975,
+     0.8323
     ],
-    "win_rate": 0.7143,
-    "wins": 35
+    "win_rate": 0.7308,
+    "wins": 38
    },
    "losses": 14,
-   "mean_entry": 0.8438,
-   "n": 47,
-   "roi": -0.1807,
+   "mean_entry": 0.847,
+   "n": 50,
+   "roi": -0.163,
    "roi_ci95": [
-    -0.333,
-    -0.0429
+    -0.3059,
+    -0.0325
    ],
-   "win_rate": 0.7021,
-   "wins": 33
+   "win_rate": 0.72,
+   "wins": 36
   }
  }
 }
