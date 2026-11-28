@@ -4,21 +4,21 @@
  "capture_health": {
   "by_outcome": {
    "NO_MARKET": 490,
-   "OK": 3931,
+   "OK": 3934,
    "REQUEST_FAILED": 1
   },
   "in_window_by_outcome": {
    "NO_MARKET": 392,
-   "OK": 3153,
+   "OK": 3154,
    "REQUEST_FAILED": 1
   },
   "last_cycle_errors": [],
-  "spread_attempts": 4422,
-  "spread_attempts_in_window": 3546,
+  "spread_attempts": 4425,
+  "spread_attempts_in_window": 3547,
   "system_failures": 82
  },
  "kind": "PROSPECTIVE research state only: no recommendation, no sizing, not read by SIFT.",
- "last_ledger_row_at": "2026-11-28T23:22:50Z",
+ "last_ledger_row_at": "2026-11-28T23:32:49Z",
  "never_emitted": [
   "EDGE_CONFIRMED"
  ],
@@ -34,9 +34,9 @@
  "season": 2026,
  "streams": {
   "CFB-PROS-001": {
-   "awaiting_entry": 4,
+   "awaiting_entry": 2,
    "entries": {
-    "ELIGIBLE": 109,
+    "ELIGIBLE": 111,
     "MARKET_NOT_OFFERED": 35
    },
    "entry_reasons": {
@@ -111,13 +111,13 @@
    }
   },
   "CFB-PROS-002": {
-   "awaiting_entry": 1,
+   "awaiting_entry": 0,
    "entries": {
-    "EXCLUDED_PROTOCOL": 39,
+    "EXCLUDED_PROTOCOL": 40,
     "MARKET_NOT_OFFERED": 2
    },
    "entry_reasons": {
-    "IMPLIED_MARGIN_NOT_BELOW_3": 39,
+    "IMPLIED_MARGIN_NOT_BELOW_3": 40,
     "NO_SPREAD_LADDER_IN_WINDOW": 2
    },
    "next_read": {
