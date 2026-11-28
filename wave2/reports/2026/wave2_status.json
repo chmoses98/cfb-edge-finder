@@ -4,21 +4,21 @@
  "capture_health": {
   "by_outcome": {
    "NO_MARKET": 490,
-   "OK": 3928,
+   "OK": 3931,
    "REQUEST_FAILED": 1
   },
   "in_window_by_outcome": {
    "NO_MARKET": 392,
-   "OK": 3150,
+   "OK": 3153,
    "REQUEST_FAILED": 1
   },
   "last_cycle_errors": [],
-  "spread_attempts": 4419,
-  "spread_attempts_in_window": 3543,
+  "spread_attempts": 4422,
+  "spread_attempts_in_window": 3546,
   "system_failures": 82
  },
  "kind": "PROSPECTIVE research state only: no recommendation, no sizing, not read by SIFT.",
- "last_ledger_row_at": "2026-11-28T23:11:47Z",
+ "last_ledger_row_at": "2026-11-28T23:22:50Z",
  "never_emitted": [
   "EDGE_CONFIRMED"
  ],
@@ -44,7 +44,7 @@
    },
    "next_read": {
     "at_n": 200,
-    "remaining": 98,
+    "remaining": 96,
     "state": "INTERIM"
    },
    "observation_reasons": {
@@ -57,55 +57,55 @@
     "EXCLUDED_PROTOCOL": 746,
     "PENDING": 148
    },
-   "settlement_pending": 5,
+   "settlement_pending": 3,
    "summary": {
     "ats_like": {
-     "losses": 51,
+     "losses": 52,
      "pushes": 1,
-     "rate": 0.49504950495049505,
+     "rate": 0.49514563106796117,
      "rate_ci95": [
-      0.3995266805102293,
-      0.5909351080679871
+      0.4005157766877741,
+      0.5901245607707564
      ],
-     "wins": 50
+     "wins": 51
     },
     "economics": {
-     "fee_adjusted_pnl": -2.5,
-     "hits": 51,
-     "mean_price": 0.5045098039215685,
-     "n": 102,
+     "fee_adjusted_pnl": -2.59,
+     "hits": 52,
+     "mean_price": 0.5049038461538461,
+     "n": 104,
      "roi_ci95_bootstrap": [
-      -0.23307504108264665,
-      0.13425592442169804
+      -0.2324596463981075,
+      0.13491795097200143
      ],
-     "roi_on_outlay": -0.046728971962616855,
+     "roi_on_outlay": -0.04744458692068147,
      "unavailable": 0
     },
     "home_away": {
-     "away": 57,
+     "away": 59,
      "home": 45
     },
-    "n": 102,
-    "outright_win_rate": 0.6568627450980392,
+    "n": 104,
+    "outright_win_rate": 0.6538461538461539,
     "residual": {
      "ci95_bootstrap": [
-      -2.2120069607843136,
-      3.847136397058824
+      -2.2583734615384614,
+      3.8658060817307707
      ],
-     "mean": 0.8489460784313723,
+     "mean": 0.7724384615384616,
      "median": -0.03125,
-     "positive_rate": 0.49019607843137253,
+     "positive_rate": 0.49038461538461536,
      "positive_rate_ci95": [
-      0.3953140272637241,
-      0.5857897857195398
+      0.396375856482595,
+      0.5850784003322597
      ],
      "quantiles": {
-      "10": -19.349999999999998,
-      "25": -10.14065,
-      "75": 10.267825,
-      "90": 19.66306000000001
+      "10": -19.049999999999997,
+      "25": -10.187525,
+      "75": 10.089275,
+      "90": 19.274980000000003
      },
-     "sd": 15.713301823864256
+     "sd": 15.605260511510169
     },
     "verdict": "INTERIM"
    }
