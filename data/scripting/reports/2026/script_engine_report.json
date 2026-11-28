@@ -3,15 +3,15 @@
   "min_games_per_archetype_required": 30,
   "note": "Script probabilities stay null until every published archetype has at least the required number of prospectively frozen, settled games, and a calibration method is validated out of sample.",
   "ready": false,
-  "smallest_archetype_sample": 6
+  "smallest_archetype_sample": 7
  },
  "expression_performance": {
   "AGGRESSIVE": {
    "ALL": {
-    "expressions": 4588,
-    "profit_per_contract": -0.0432,
+    "expressions": 4699,
+    "profit_per_contract": -0.0424,
     "sample": "ok",
-    "win_rate": 0.5713
+    "win_rate": 0.5716
    },
    "HIGH": {
     "expressions": 2497,
@@ -20,10 +20,10 @@
     "win_rate": 0.5647
    },
    "LOW": {
-    "expressions": 1901,
-    "profit_per_contract": -0.0502,
+    "expressions": 2012,
+    "profit_per_contract": -0.0479,
     "sample": "ok",
-    "win_rate": 0.5755
+    "win_rate": 0.576
    },
    "MEDIUM": {
     "expressions": 190,
@@ -34,10 +34,10 @@
   },
   "BEST_EXPRESSION": {
    "ALL": {
-    "expressions": 456,
-    "profit_per_contract": -0.0617,
+    "expressions": 464,
+    "profit_per_contract": -0.0619,
     "sample": "ok",
-    "win_rate": 0.7741
+    "win_rate": 0.7737
    },
    "HIGH": {
     "expressions": 254,
@@ -46,10 +46,10 @@
     "win_rate": 0.7717
    },
    "LOW": {
-    "expressions": 174,
-    "profit_per_contract": -0.0414,
+    "expressions": 182,
+    "profit_per_contract": -0.0428,
     "sample": "ok",
-    "win_rate": 0.7931
+    "win_rate": 0.7912
    },
    "MEDIUM": {
     "expressions": 28,
@@ -60,10 +60,10 @@
   },
   "CONTRADICTED": {
    "ALL": {
-    "expressions": 4349,
-    "profit_per_contract": -0.0416,
+    "expressions": 4438,
+    "profit_per_contract": -0.042,
     "sample": "ok",
-    "win_rate": 0.267
+    "win_rate": 0.2652
    },
    "HIGH": {
     "expressions": 2376,
@@ -72,10 +72,10 @@
     "win_rate": 0.2698
    },
    "LOW": {
-    "expressions": 1788,
-    "profit_per_contract": -0.0366,
+    "expressions": 1877,
+    "profit_per_contract": -0.0377,
     "sample": "ok",
-    "win_rate": 0.2673
+    "win_rate": 0.2632
    },
    "MEDIUM": {
     "expressions": 185,
@@ -86,10 +86,10 @@
   },
   "MULTI_SCRIPT": {
    "ALL": {
-    "expressions": 1717,
-    "profit_per_contract": -0.0686,
+    "expressions": 1757,
+    "profit_per_contract": -0.0688,
     "sample": "ok",
-    "win_rate": 0.7816
+    "win_rate": 0.782
    },
    "HIGH": {
     "expressions": 905,
@@ -98,10 +98,10 @@
     "win_rate": 0.7514
    },
    "LOW": {
-    "expressions": 773,
-    "profit_per_contract": -0.0401,
+    "expressions": 813,
+    "profit_per_contract": -0.042,
     "sample": "ok",
-    "win_rate": 0.8085
+    "win_rate": 0.8081
    },
    "MEDIUM": {
     "expressions": 39,
@@ -112,10 +112,10 @@
   },
   "SINGLE_SCRIPT": {
    "ALL": {
-    "expressions": 2803,
-    "profit_per_contract": -0.0366,
+    "expressions": 2861,
+    "profit_per_contract": -0.0336,
     "sample": "ok",
-    "win_rate": 0.6875
+    "win_rate": 0.6903
    },
    "HIGH": {
     "expressions": 1519,
@@ -124,10 +124,10 @@
     "win_rate": 0.709
    },
    "LOW": {
-    "expressions": 1140,
-    "profit_per_contract": -0.0442,
+    "expressions": 1198,
+    "profit_per_contract": -0.0366,
     "sample": "ok",
-    "win_rate": 0.6544
+    "win_rate": 0.6628
    },
    "MEDIUM": {
     "expressions": 144,
@@ -149,8 +149,8 @@
    "sample": "ok"
   },
   "AWAY_EARLY_DOWN_ADVANTAGE": {
-   "described": 0.7407,
-   "games": 108,
+   "described": 0.7273,
+   "games": 110,
    "sample": "ok"
   },
   "AWAY_EXPLOSIVE_ADVANTAGE": {
@@ -159,8 +159,8 @@
    "sample": "ok"
   },
   "AWAY_FINISHING_ADVANTAGE": {
-   "described": 0.6667,
-   "games": 108,
+   "described": 0.6757,
+   "games": 111,
    "sample": "ok"
   },
   "AWAY_PASS_ADVANTAGE": {
@@ -174,28 +174,28 @@
    "sample": "ok"
   },
   "AWAY_RUSH_ADVANTAGE": {
-   "described": 0.5758,
-   "games": 66,
+   "described": 0.5652,
+   "games": 69,
    "sample": "ok"
   },
   "AWAY_RUSH_EXPLOSIVE_ADVANTAGE": {
-   "described": 0.6818,
-   "games": 66,
+   "described": 0.6618,
+   "games": 68,
    "sample": "ok"
   },
   "AWAY_SCORING_ADVANTAGE": {
-   "described": 0.626,
-   "games": 123,
+   "described": 0.632,
+   "games": 125,
    "sample": "ok"
   },
   "AWAY_SUSTAINED_EFFICIENCY_ADVANTAGE": {
-   "described": 0.7636,
-   "games": 110,
+   "described": 0.75,
+   "games": 112,
    "sample": "ok"
   },
   "HIGH_POSSESSION_ENVIRONMENT": {
-   "described": 0.8491,
-   "games": 53,
+   "described": 0.8545,
+   "games": 55,
    "sample": "ok"
   },
   "HOME_DEFENSIVE_CONTROL": {
@@ -204,78 +204,78 @@
    "sample": "ok"
   },
   "HOME_DISRUPTION_ADVANTAGE": {
-   "described": 0.5441,
-   "games": 68,
+   "described": 0.5571,
+   "games": 70,
    "sample": "ok"
   },
   "HOME_EARLY_DOWN_ADVANTAGE": {
-   "described": 0.7857,
-   "games": 140,
+   "described": 0.7872,
+   "games": 141,
    "sample": "ok"
   },
   "HOME_EXPLOSIVE_ADVANTAGE": {
-   "described": 0.78,
-   "games": 100,
+   "described": 0.7767,
+   "games": 103,
    "sample": "ok"
   },
   "HOME_FINISHING_ADVANTAGE": {
-   "described": 0.7619,
-   "games": 126,
+   "described": 0.7638,
+   "games": 127,
    "sample": "ok"
   },
   "HOME_PASS_ADVANTAGE": {
-   "described": 0.7568,
-   "games": 74,
+   "described": 0.76,
+   "games": 75,
    "sample": "ok"
   },
   "HOME_PASS_EXPLOSIVE_ADVANTAGE": {
-   "described": 0.6962,
-   "games": 79,
+   "described": 0.7,
+   "games": 80,
    "sample": "ok"
   },
   "HOME_RUSH_ADVANTAGE": {
-   "described": 0.6375,
-   "games": 80,
+   "described": 0.631,
+   "games": 84,
    "sample": "ok"
   },
   "HOME_RUSH_EXPLOSIVE_ADVANTAGE": {
-   "described": 0.65,
-   "games": 80,
+   "described": 0.6506,
+   "games": 83,
    "sample": "ok"
   },
   "HOME_SCORING_ADVANTAGE": {
-   "described": 0.7762,
-   "games": 143,
+   "described": 0.7778,
+   "games": 144,
    "sample": "ok"
   },
   "HOME_SUSTAINED_EFFICIENCY_ADVANTAGE": {
-   "described": 0.8162,
-   "games": 136,
+   "described": 0.8175,
+   "games": 137,
    "sample": "ok"
   },
   "LOW_POSSESSION_ENVIRONMENT": {
-   "described": 0.8308,
-   "games": 65,
+   "described": 0.8333,
+   "games": 66,
    "sample": "ok"
   }
  },
  "not_a_claim_of_edge": "Expression performance is research-unit bookkeeping at recorded entry prices. It is not evidence of an edge until the sample supports it, and no stake is implied.",
  "publications": {
   "games": 938,
-  "rows": 47910
+  "rows": 47940
  },
  "schema_version": "cfb_script_engine_report/1.0.0",
  "script_accuracy": {
-  "any_script_described": 0.251,
+  "any_script_described": 0.252,
   "by_data_confidence": {
    "HIGH": {
-    "described": 0.1849,
-    "games": 265,
+    "described": 0.1842,
+    "games": 266,
     "sample": "ok"
    },
    "LOW": {
-    "described": 0.1429,
-    "games": 175,
+    "described": 0.1444,
+    "games": 180,
     "sample": "ok"
    },
    "MEDIUM": {
@@ -286,13 +286,13 @@
   },
   "by_primary_archetype": {
    "AWAY_CONTROL": {
-    "described": 0.1889,
-    "games": 90,
+    "described": 0.1868,
+    "games": 91,
     "sample": "ok"
    },
    "COMPETITIVE_GRIND": {
-    "described": 0.2,
-    "games": 50,
+    "described": 0.1961,
+    "games": 51,
     "sample": "ok"
    },
    "COMPETITIVE_SHOOTOUT": {
@@ -301,13 +301,13 @@
     "sample": "ok"
    },
    "COMPETITIVE_TOSSUP": {
-    "described": 0.4894,
-    "games": 47,
+    "described": 0.5,
+    "games": 48,
     "sample": "ok"
    },
    "EXPLOSIVE_UPSET": {
-    "described": 0.1667,
-    "games": 6,
+    "described": 0.1429,
+    "games": 7,
     "sample": "insufficient"
    },
    "FAVORITE_PULLS_AWAY": {
@@ -316,13 +316,13 @@
     "sample": "insufficient"
    },
    "HOME_CONTROL": {
-    "described": 0.0667,
-    "games": 105,
+    "described": 0.066,
+    "games": 106,
     "sample": "ok"
    },
    "PACE_DRIVEN_OVER": {
-    "described": 0.2222,
-    "games": 9,
+    "described": 0.2,
+    "games": 10,
     "sample": "insufficient"
    },
    "TURNOVER_DISRUPTION": {
@@ -336,22 +336,22 @@
     "sample": "insufficient"
    }
   },
-  "games": 486,
-  "primary_described": 0.1584,
-  "primary_or_secondary_described": 0.1934,
+  "games": 492,
+  "primary_described": 0.1585,
+  "primary_or_secondary_described": 0.1951,
   "realized_archetypes": {
    "AMBIGUOUS": 20,
    "AWAY_CONTROL": 71,
    "COMPETITIVE_GRIND": 48,
-   "COMPETITIVE_SHOOTOUT": 49,
+   "COMPETITIVE_SHOOTOUT": 51,
    "COMPETITIVE_TOSSUP": 112,
    "EXPLOSIVE_UPSET": 7,
-   "FAVORITE_PULLS_AWAY": 93,
-   "HOME_CONTROL": 75,
-   "TURNOVER_DISRUPTION": 11
+   "FAVORITE_PULLS_AWAY": 95,
+   "HOME_CONTROL": 76,
+   "TURNOVER_DISRUPTION": 12
   }
  },
  "settled": {
-  "games": 486
+  "games": 492
  }
 }
