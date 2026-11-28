@@ -24,23 +24,24 @@
  },
  "population": {
   "awaiting_kickoff": {
-   "AWAY_CONTROL_STRONG": 1,
-   "HOME_CONTROL_MODERATE": 1,
+   "AWAY_CONTROL_STRONG": 3,
+   "HOME_CONTROL_MODERATE": 3,
+   "HOME_CONTROL_STRONG": 1,
    "NO_CONTROL": 1
   },
   "by_strength": {
-   "MODERATE": 67,
+   "MODERATE": 69,
    "NO_CONTROL": 178,
-   "STRONG": 60
+   "STRONG": 63
   },
   "by_tier": {
    "AWAY_CONTROL_MODERATE": 29,
-   "AWAY_CONTROL_STRONG": 24,
-   "HOME_CONTROL_MODERATE": 38,
-   "HOME_CONTROL_STRONG": 36,
+   "AWAY_CONTROL_STRONG": 26,
+   "HOME_CONTROL_MODERATE": 40,
+   "HOME_CONTROL_STRONG": 37,
    "NO_CONTROL": 178
   },
-  "final_pregame_games": 305,
+  "final_pregame_games": 310,
   "missing_final_pregame": [
    {
     "event_id": "401856823",
@@ -3101,16 +3102,6 @@
     "event_id": "401856874",
     "game_key": "26NOV28BAYHOU",
     "kickoff_utc": "2026-11-28T05:00:00Z"
-   },
-   {
-    "event_id": "401858315",
-    "game_key": "26NOV28PITTCAL",
-    "kickoff_utc": "2026-11-28T05:00:00Z"
-   },
-   {
-    "event_id": "401858538",
-    "game_key": "26NOV28PURIND",
-    "kickoff_utc": "2026-11-28T05:00:00Z"
    }
   ]
  },
@@ -3215,29 +3206,29 @@
    "source": "AUTOMATIC_GATE",
    "status": "REVIEW_REQUIRED"
   },
-  "settled_rows": 107,
+  "settled_rows": 108,
   "strong": {
    "break_even": 0.8602,
-   "fee_adjusted_pnl": -7.01,
+   "fee_adjusted_pnl": -6.87,
    "football": {
-    "n": 52,
+    "n": 53,
     "wilson95": [
-     0.5975,
-     0.8323
+     0.6042,
+     0.8356
     ],
-    "win_rate": 0.7308,
-    "wins": 38
+    "win_rate": 0.7358,
+    "wins": 39
    },
    "losses": 14,
-   "mean_entry": 0.847,
-   "n": 50,
-   "roi": -0.163,
+   "mean_entry": 0.8471,
+   "n": 51,
+   "roi": -0.1566,
    "roi_ci95": [
-    -0.3059,
-    -0.0325
+    -0.2989,
+    -0.0248
    ],
-   "win_rate": 0.72,
-   "wins": 36
+   "win_rate": 0.7255,
+   "wins": 37
   }
  }
 }

@@ -18,7 +18,7 @@
   "system_failures": 82
  },
  "kind": "PROSPECTIVE research state only: no recommendation, no sizing, not read by SIFT.",
- "last_ledger_row_at": "2026-11-28T21:41:47Z",
+ "last_ledger_row_at": "2026-11-28T21:56:48Z",
  "never_emitted": [
   "EDGE_CONFIRMED"
  ],
@@ -44,7 +44,7 @@
    },
    "next_read": {
     "at_n": 200,
-    "remaining": 100,
+    "remaining": 99,
     "state": "INTERIM"
    },
    "observation_reasons": {
@@ -57,61 +57,61 @@
     "EXCLUDED_PROTOCOL": 744,
     "PENDING": 146
    },
-   "settlement_pending": 6,
+   "settlement_pending": 5,
    "summary": {
     "ats_like": {
      "losses": 50,
      "pushes": 1,
-     "rate": 0.494949494949495,
+     "rate": 0.5,
      "rate_ci95": [
-      0.39850799791397756,
-      0.5917682971574147
+      0.4038315303659956,
+      0.5961684696340044
      ],
-     "wins": 49
+     "wins": 50
     },
     "economics": {
-     "fee_adjusted_pnl": -2.45,
-     "hits": 50,
-     "mean_price": 0.5045,
-     "n": 100,
+     "fee_adjusted_pnl": -1.97,
+     "hits": 51,
+     "mean_price": 0.5044554455445545,
+     "n": 101,
      "roi_ci95_bootstrap": [
-      -0.23474999966156865,
-      0.1428571428571428
+      -0.2255420018671698,
+      0.14856500082797272
      ],
-     "roi_on_outlay": -0.04671115347950432,
+     "roi_on_outlay": -0.03719086275250145,
      "unavailable": 0
     },
     "home_away": {
-     "away": 55,
+     "away": 56,
      "home": 45
     },
-    "n": 100,
-    "outright_win_rate": 0.66,
+    "n": 101,
+    "outright_win_rate": 0.6633663366336634,
     "residual": {
      "ci95_bootstrap": [
-      -2.10180325,
-      4.232002550000001
+      -1.9608506683168316,
+      4.039341831683169
      ],
-     "mean": 0.9766069999999998,
-     "median": -0.03125,
-     "positive_rate": 0.49,
+     "mean": 0.9736881188118809,
+     "median": 0.0,
+     "positive_rate": 0.49504950495049505,
      "positive_rate_ci95": [
-      0.3942199893044113,
-      0.5865198806597283
+      0.3995266805102293,
+      0.5909351080679871
      ],
      "quantiles": {
-      "10": -19.52222,
-      "25": -10.08855,
-      "75": 10.5022,
-      "90": 19.88389
+      "10": -19.5,
+      "25": -10.0625,
+      "75": 10.3571,
+      "90": 19.8571
      },
-     "sd": 15.820106808500844
+     "sd": 15.7408348617428
     },
     "verdict": "INTERIM"
    }
   },
   "CFB-PROS-002": {
-   "awaiting_entry": 1,
+   "awaiting_entry": 4,
    "entries": {
     "EXCLUDED_PROTOCOL": 36,
     "MARKET_NOT_OFFERED": 2
@@ -129,7 +129,7 @@
     "STRONG_CONTROL_WITHOUT_FINAL_PREGAME_BEFORE_WINDOW_CLOSE": 82
    },
    "observations": {
-    "PENDING": 39,
+    "PENDING": 42,
     "SYSTEM_FAILURE": 82
    },
    "settlement_pending": 0,
