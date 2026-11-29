@@ -1,19 +1,37 @@
 {
- "catalog_captured_at": "2026-11-29T15:46:59.404588Z",
+ "catalog_captured_at": "2026-11-29T20:52:51.772455Z",
  "counts": {
-  "KICKED_OFF_FROZEN": 52,
+  "KICKED_OFF_FROZEN": 17,
   "NO_SCRIPT_CLEARED_EVIDENCE": 5,
-  "SCRIPTS_GENERATED": 7,
+  "SCRIPTS_GENERATED": 9,
   "SINGLE_SCRIPT": 6
  },
  "football_manifest": {
-  "fetched_at": "2026-11-29T20:15:49Z",
+  "fetched_at": "2026-11-29T20:58:05Z",
   "games_in_log": 891,
   "play_log_coverage": 1.0
  },
  "games": {
+  "26DEC04JVSTLIB": {
+   "artifact_hash": "2f75827cac579954a017e3298214bb81709823814263d5fed367bb8bfe4235d3",
+   "data_confidence": "HIGH",
+   "expressions_mapped": 104,
+   "freshness": "FRESH",
+   "identity": "PASS",
+   "scripts": [
+    "PRIMARY:HOME_CONTROL",
+    "DANGER:UNDERDOG_HANGS_AROUND"
+   ],
+   "status": "SCRIPTS_GENERATED",
+   "survivors": 8,
+   "v2": {
+    "claims_artifact_hash": "e7a135dcde35c75f3257f39f94b8dda47edfc6c6d2f177cb672797e70a957298",
+    "control": "HOME_CONTROL_MODERATE",
+    "status": "CLAIMS_PUBLISHED"
+   }
+  },
   "26DEC04LTGASO": {
-   "artifact_hash": "2d9bf1ced3ee1c40d22cf8f2a941d19c539614f0c7949c7f5c215349c00d58ea",
+   "artifact_hash": "e442551eae792ccac9152e532d1a2445592590dcdbd462f8d26f2590494bdbdc",
    "data_confidence": "HIGH",
    "expressions_mapped": 100,
    "freshness": "FRESH",
@@ -24,13 +42,32 @@
    "status": "SINGLE_SCRIPT",
    "survivors": 2,
    "v2": {
-    "claims_artifact_hash": "2f190e6a93140c303a58ee5129372bfbc22ff8719ac451a5644ef4e581d02ccb",
+    "claims_artifact_hash": "f14160e2d66079e3009d4c2dff6451b280ce514e7ba1d1559317b92373f6c24c",
     "control": null,
     "status": "CLAIMS_PUBLISHED"
    }
   },
+  "26DEC04NDSUUNM": {
+   "artifact_hash": "c0988bdcf0c52f9220f6082a319f87b9f4e5d0539ab1aed32e1a8518f873e82d",
+   "data_confidence": "LOW",
+   "expressions_mapped": 104,
+   "freshness": "FRESH",
+   "identity": "PASS",
+   "scripts": [
+    "PRIMARY:HOME_CONTROL",
+    "SECONDARY:COMPETITIVE_GRIND",
+    "DANGER:UNDERDOG_HANGS_AROUND"
+   ],
+   "status": "SCRIPTS_GENERATED",
+   "survivors": 8,
+   "v2": {
+    "claims_artifact_hash": "088580aa045d54e28aff252da55aff0fce76ac0cf9d80f2ee9e7295e2971a9a7",
+    "control": "HOME_CONTROL_MODERATE",
+    "status": "CLAIMS_PUBLISHED"
+   }
+  },
   "26DEC04SDSUBSU": {
-   "artifact_hash": "c68e289223f104e5d3bf642527bbd366d9ef5ab92b636c20a2cfd7bf1f711137",
+   "artifact_hash": "61b55311978708a90ccaa53e30a48dfe198ac2feb502b25c56d2fed95438cc8d",
    "data_confidence": "HIGH",
    "expressions_mapped": 106,
    "freshness": "FRESH",
@@ -42,13 +79,13 @@
    "status": "SCRIPTS_GENERATED",
    "survivors": 18,
    "v2": {
-    "claims_artifact_hash": "bf336fc32ea997802d7869a3c70a30c008915a216ed934632a7b109e633fea68",
+    "claims_artifact_hash": "46573e82165832068b799d50fbeb4b1341bd080979f6af5db2a80dd89020cb6b",
     "control": "HOME_CONTROL_STRONG",
     "status": "CLAIMS_PUBLISHED"
    }
   },
   "26DEC04UTAHTTU": {
-   "artifact_hash": "350b621d57e1421d38f0ad659699e078d9c57fe5b44a641d31a62c1ede37cfbe",
+   "artifact_hash": "e3dab02657d12b4a0dc8ee1781fc9e2d3b630ac14e93138efdd0a437b1e0e114",
    "data_confidence": "LOW",
    "expressions_mapped": 4,
    "freshness": "FRESH",
@@ -59,7 +96,7 @@
    "status": "SINGLE_SCRIPT",
    "survivors": 0,
    "v2": {
-    "claims_artifact_hash": "8bc24cc400674d6df52b4c9b1dc0d33d82649fde0e6a7a2aa87da3199f96b104",
+    "claims_artifact_hash": "7867a6740e9c89f19acd2e65504674f81dcf5ef650f3bd66e402a0218275609f",
     "control": null,
     "status": "CLAIMS_PUBLISHED"
    }
@@ -95,7 +132,7 @@
    }
   },
   "26DEC05INDUCLA": {
-   "artifact_hash": "b3ea2ed709ff85a21c3a40aee7543138d03c174221b1482dfbe7f4082f9a3338",
+   "artifact_hash": "d8389850169ed6c0ef68c7dc0f1f06b6e199e7d39400ce9e708027f1d7f5e187",
    "data_confidence": "HIGH",
    "expressions_mapped": 104,
    "freshness": "FRESH",
@@ -106,7 +143,7 @@
    "status": "SINGLE_SCRIPT",
    "survivors": 2,
    "v2": {
-    "claims_artifact_hash": "d2b79bd00d107c75645708218e493c35bd97d38c5b35e8c1d85eef453a69aa84",
+    "claims_artifact_hash": "4bb58bebfdc9ff4e236fc416cd69fc742bddb13453e9f150866ec8b4b7bf9d40",
     "control": null,
     "status": "CLAIMS_PUBLISHED"
    }
@@ -175,7 +212,7 @@
    }
   },
   "26DEC05TEXUGA": {
-   "artifact_hash": "87e552cad41cc30035b528c57fb18840f6116823f9b991e704f69dfc9a914b32",
+   "artifact_hash": "6f39b475d77d6cf51139d8d383ad754c7a2ef4898e5c77b5270523385044bbe3",
    "data_confidence": "HIGH",
    "expressions_mapped": 104,
    "freshness": "FRESH",
@@ -188,7 +225,7 @@
    "status": "SCRIPTS_GENERATED",
    "survivors": 8,
    "v2": {
-    "claims_artifact_hash": "486fd34adfa584104c367b07f70d6e0fa8b56580c365dac9f0773860d85a266f",
+    "claims_artifact_hash": "5db688dd35dde0984a2ea7b4760078e66cf650a6b103193bab678c1c7dbda802",
     "control": "HOME_CONTROL_MODERATE",
     "status": "CLAIMS_PUBLISHED"
    }
@@ -212,7 +249,7 @@
    }
   },
   "26DEC05TOLBUFF": {
-   "artifact_hash": "0187947364b86493f0b192d8067c0d4d247b65fc4fd3f1d18f47817f28495116",
+   "artifact_hash": "60796ff2b5b75d6ced6b50a31c14f2504b5c81fa24c9a921d1dc76fd5235ace2",
    "data_confidence": "HIGH",
    "expressions_mapped": 104,
    "freshness": "FRESH",
@@ -225,7 +262,7 @@
    "status": "SCRIPTS_GENERATED",
    "survivors": 21,
    "v2": {
-    "claims_artifact_hash": "4fbf95d3d834bdc9260fea28bfc640d9d750ce6e2367177df36342a0154d6766",
+    "claims_artifact_hash": "ebdb51d9b1a845a22d415c9d3c40c9c00e271ad142cf91617ae496ffa26c33af",
     "control": "AWAY_CONTROL_STRONG",
     "status": "CLAIMS_PUBLISHED"
    }
@@ -249,7 +286,7 @@
    }
   },
   "26DEC05UNTUTSA": {
-   "artifact_hash": "f00bc7350f08eebcc938bd01e1f2455e07551633dd6885b5b840a34586746f41",
+   "artifact_hash": "c770a7756342b8111ded42064d7bfe86cf2e745c9420885f18fcd905061c8e50",
    "data_confidence": "LOW",
    "expressions_mapped": 104,
    "freshness": "FRESH",
@@ -260,13 +297,13 @@
    "status": "SINGLE_SCRIPT",
    "survivors": 2,
    "v2": {
-    "claims_artifact_hash": "06544896fc2de7bcfea8912dc9e7e05a1ea4750bf44309705774e648d6abc20a",
+    "claims_artifact_hash": "c0da6112a0d4877f555d1a7ad271875b0fb8d00340c806ce6bb9980c4c90ab98",
     "control": null,
     "status": "CLAIMS_PUBLISHED"
    }
   },
   "26DEC05WAKEMIA": {
-   "artifact_hash": "61890e30d430f87d3465fed794c343e8671f280bb858b5bbe56e34c68fd4e835",
+   "artifact_hash": "e1f3e6f7e8b9b8fdc3e16083966721e24ad3e4afc0ce6f555df6fe69d016437a",
    "data_confidence": "HIGH",
    "expressions_mapped": 100,
    "freshness": "FRESH",
@@ -277,7 +314,7 @@
    "status": "SINGLE_SCRIPT",
    "survivors": 2,
    "v2": {
-    "claims_artifact_hash": "72eea10dc044ae4de84321f24c246d566cb68e21c39b266a940bbf3ace14657e",
+    "claims_artifact_hash": "b3f8f61289288fb3ef9f6de658da0cbfe1dec950fb88fe28cb8e1c75304ed3c5",
     "control": null,
     "status": "CLAIMS_PUBLISHED"
    }
@@ -300,7 +337,7 @@
    }
   },
   "26DEC12NAVYARMY": {
-   "artifact_hash": "f1cc22acea0a4e3bee83b1de665f23a4be5c927792e27aef4cd32b6adf7dfe32",
+   "artifact_hash": "78dce839f187e67551a9e69fac08f6e8446b8607adbc1b83c45972639ce4a3d6",
    "data_confidence": "HIGH",
    "expressions_mapped": 4,
    "freshness": "FRESH",
@@ -312,16 +349,10 @@
    "status": "SCRIPTS_GENERATED",
    "survivors": 1,
    "v2": {
-    "claims_artifact_hash": "24262c805255f9209794907d755fd6fc39fbf4919c9f1d3feff4c21072f3ebdd",
+    "claims_artifact_hash": "3c7c006b224e61230429d8defe4762feb67fa7187124b18400ff3a52b74d6167",
     "control": "AWAY_CONTROL_MODERATE",
     "status": "CLAIMS_PUBLISHED"
    }
-  },
-  "26NOV28ALBYLEH": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28ARMYRICE": {
-   "status": "KICKED_OFF_FROZEN"
   },
   "26NOV28ASUARIZ": {
    "status": "KICKED_OFF_FROZEN"
@@ -329,40 +360,7 @@
   "26NOV28AUBALA": {
    "status": "KICKED_OFF_FROZEN"
   },
-  "26NOV28BCMIA": {
-   "status": "KICKED_OFF_FROZEN"
-  },
   "26NOV28BSUCSU": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28CCARJMU": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28CINBYU": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28DAYTNTC": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28DUKEWAKE": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28FAUECU": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28GRAMSOU": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28GTUGA": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28HARVMONM": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28IDSTUND": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28ILLNW": {
    "status": "KICKED_OFF_FROZEN"
   },
   "26NOV28ILSTPEAY": {
@@ -371,49 +369,13 @@
   "26NOV28IWMONT": {
    "status": "KICKED_OFF_FROZEN"
   },
-  "26NOV28JVSTDEL": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28KENNWKU": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28KSUISU": {
-   "status": "KICKED_OFF_FROZEN"
-  },
   "26NOV28KUOKST": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28LIBMOSU": {
    "status": "KICKED_OFF_FROZEN"
   },
   "26NOV28LIUNAU": {
    "status": "KICKED_OFF_FROZEN"
   },
-  "26NOV28LOUUK": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28LTGASO": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28MASSBGSU": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28MICHOSU": {
-   "status": "KICKED_OFF_FROZEN"
-  },
   "26NOV28MSURUTG": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28NAVYCHAR": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28NCSTUNC": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28NDSYR": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28NMSUMTU": {
    "status": "KICKED_OFF_FROZEN"
   },
   "26NOV28OKLAMIZZ": {
@@ -425,25 +387,13 @@
   "26NOV28PITTCAL": {
    "status": "KICKED_OFF_FROZEN"
   },
-  "26NOV28PSUMD": {
-   "status": "KICKED_OFF_FROZEN"
-  },
   "26NOV28PURIND": {
    "status": "KICKED_OFF_FROZEN"
   },
   "26NOV28SACHAW": {
    "status": "KICKED_OFF_FROZEN"
   },
-  "26NOV28SHSUFIU": {
-   "status": "KICKED_OFF_FROZEN"
-  },
   "26NOV28TENNVAN": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28TROYARST": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28TULNUSF": {
    "status": "KICKED_OFF_FROZEN"
   },
   "26NOV28TXSTUSU": {
@@ -452,32 +402,14 @@
   "26NOV28UABUNT": {
    "status": "KICKED_OFF_FROZEN"
   },
-  "26NOV28UCFCOLO": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28ULLGAST": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28USCUCLA": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28USMODU": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28UVAVT": {
-   "status": "KICKED_OFF_FROZEN"
-  },
   "26NOV28WASHORE": {
-   "status": "KICKED_OFF_FROZEN"
-  },
-  "26NOV28WIUWEB": {
    "status": "KICKED_OFF_FROZEN"
   }
  },
- "ledger_rows_written": 9,
+ "ledger_rows_written": 11,
  "methodology_version": "cfb-script-engine/1.3.0",
  "v2": {
-  "ledger_rows_written": 9,
+  "ledger_rows_written": 11,
   "methodology_version": "cfb-script-engine/2.0.0",
   "status": "SHADOW"
  }
