@@ -1,32 +1,32 @@
 ## CFB projection scorecard — last 28 days
 
-Generated 2026-11-29T00:02:49Z. Research only; nothing here is a betting signal.
+Generated 2026-11-29T20:27:58Z. Research only; nothing here is a betting signal.
 
-Archived pregame forecasts: 52889 across 381 games. Settled: 21298 (void/DNP 162, stat corrections 0).
+Archived pregame forecasts: 52889 across 381 games. Settled: 23076 (void/DNP 174, stat corrections 321).
 
 | Stat | Model | n (games) | MAE | Bias | CRPS | 80% range caught | vs incumbent (CRPS) |
 |---|---|---|---|---|---|---|---|
-| carries | pf-cfb (challenger) | 1920 (243) | 4.117 | +0.329 | 2.859 | 77% | — |
-| game_total | pf-cfb (challenger) | 243 (243) | 12.803 | +0.301 | 8.864 | 82% | — |
-| game_total | script-engine-scoring-baseline (incumbent) | 241 (241) | 12.848 | +0.554 | — | — |  |
-| margin | pf-cfb (challenger) | 243 (243) | 12.825 | +2.855 | 9.166 | 79% | — |
-| margin | script-engine-scoring-baseline (incumbent) | 241 (241) | 13.184 | +2.968 | — | — |  |
-| passing_attempts | pf-cfb (challenger) | 432 (238) | 7.279 | +1.307 | 5.199 | 82% | — |
-| passing_yards | pf-cfb (challenger) | 432 (238) | 62.639 | +10.993 | 44.520 | 87% | — |
-| receiving_yards | pf-cfb (challenger) | 4001 (243) | 18.214 | +1.001 | 12.119 | 82% | — |
-| receptions | pf-cfb (challenger) | 4001 (243) | 1.279 | +0.078 | 0.853 | 81% | — |
-| rushing_yards | pf-cfb (challenger) | 1920 (243) | 25.835 | +1.720 | 17.550 | 80% | — |
-| team_points | pf-cfb (challenger) | 486 (243) | 9.077 | +0.150 | 6.377 | 80% | — |
-| team_points | script-engine-scoring-baseline (incumbent) | 482 (241) | 9.230 | +0.277 | — | — |  |
+| carries | pf-cfb (challenger) | 2125 (269) | 4.190 | +0.296 | 2.911 | 77% | — |
+| game_total | pf-cfb (challenger) | 269 (269) | 12.502 | +0.372 | 8.687 | 84% | — |
+| game_total | script-engine-scoring-baseline (incumbent) | 267 (267) | 12.527 | +0.603 | — | — |  |
+| margin | pf-cfb (challenger) | 269 (269) | 12.706 | +2.741 | 9.150 | 79% | — |
+| margin | script-engine-scoring-baseline (incumbent) | 267 (267) | 13.077 | +2.837 | — | — |  |
+| passing_attempts | pf-cfb (challenger) | 477 (263) | 7.240 | +1.061 | 5.187 | 83% | — |
+| passing_yards | pf-cfb (challenger) | 477 (263) | 63.260 | +8.726 | 45.034 | 87% | — |
+| receiving_yards | pf-cfb (challenger) | 4442 (269) | 18.220 | +1.053 | 12.123 | 81% | — |
+| receptions | pf-cfb (challenger) | 4442 (269) | 1.288 | +0.083 | 0.858 | 82% | — |
+| rushing_yards | pf-cfb (challenger) | 2125 (269) | 26.059 | +1.699 | 17.712 | 80% | — |
+| team_points | pf-cfb (challenger) | 538 (269) | 8.983 | +0.186 | 6.324 | 80% | — |
+| team_points | script-engine-scoring-baseline (incumbent) | 534 (267) | 9.147 | +0.302 | — | — |  |
 
 **Drift checks**
 
 - carries: **OK** — within expectations
 - game_total: **OK** — within expectations
-- margin: **ALERT** — bias +2.855 (95% CI +0.780..+4.870) exceeds 5% of the mean
+- margin: **ALERT** — bias +2.741 (95% CI +1.108..+4.506) exceeds 5% of the mean
 - passing_attempts: **OK** — within expectations
-- passing_yards: **ALERT** — bias +10.993 (95% CI +2.909..+18.247) exceeds 5% of the mean
+- passing_yards: **OK** — within expectations
 - receiving_yards: **OK** — within expectations
 - receptions: **OK** — within expectations
-- rushing_yards: **ALERT** — bias +1.720 (95% CI +0.288..+3.245) exceeds 5% of the mean
+- rushing_yards: **ALERT** — bias +1.699 (95% CI +0.409..+2.963) exceeds 5% of the mean
 - team_points: **OK** — within expectations
