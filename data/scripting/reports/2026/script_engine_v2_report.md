@@ -1,6 +1,6 @@
 # CFB Script Engine V2 — prospective claim settlement
 
-Methodology `cfb-script-engine/2.0.0`. FINAL_PREGAME games: 317; settled: 229. Frozen claims only; nothing re-derived. Historical counts are frequencies of past games, never chances.
+Methodology `cfb-script-engine/2.0.0`. FINAL_PREGAME games: 317; settled: 230. Frozen claims only; nothing re-derived. Historical counts are frequencies of past games, never chances.
 
 ## CONTROL
 
@@ -8,7 +8,7 @@ Methodology `cfb-script-engine/2.0.0`. FINAL_PREGAME games: 317; settled: 229. F
 |---|---|---|---|---|
 | AWAY_CONTROL_MODERATE | 30 | 17 | 15/30 | 23/30 |
 | AWAY_CONTROL_STRONG | 26 | 18 | 14/26 | 20/26 |
-| HOME_CONTROL_MODERATE | 40 | 31 | 18/40 | 33/40 |
+| HOME_CONTROL_MODERATE | 41 | 32 | 19/41 | 34/41 |
 | HOME_CONTROL_STRONG | 37 | 29 | 17/37 | 24/37 |
 
 ## CLOSENESS
