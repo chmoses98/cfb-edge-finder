@@ -20,10 +20,10 @@
   "missed": 0,
   "observations": 443,
   "p0_unavailable": 11,
-  "settlements": 442
+  "settlements": 443
  },
  "label": "PROSPECTIVE_RESEARCH_ONLY -- no bet, no stake, no badge, no production change",
- "ledger_sha256": "949897dcc9eb8837d4b7df05ffb300fba52fb3fd2edc7590777d14d95df6ac6a",
+ "ledger_sha256": "8fc56c19abfe13b8d4283f3ad27c5a94f57b5ebf5fbf73d22bbe23eb76c88a73",
  "protocol": {
   "commit": "c9ebeee2fab99844ee3e0f5a3385740fd74df47d",
   "path": "docs/research/CFB_RUN_DEFENSE_PROSPECTIVE_PROTOCOL.md",
@@ -41,28 +41,28 @@
     "name": "slopes_on_x_rd",
     "value": {
      "drives_diff": {
-      "n": 434,
-      "slope_per_sd": -0.021015731062575496
+      "n": 435,
+      "slope_per_sd": -0.02101077234075884
      },
      "opponent_ints_diff": {
-      "n": 434,
-      "slope_per_sd": 0.11850693441702286
+      "n": 435,
+      "slope_per_sd": 0.11847897236710093
      },
      "opponent_pass_att_diff": {
-      "n": 434,
-      "slope_per_sd": 1.6057544224222822
+      "n": 435,
+      "slope_per_sd": 1.6282656663387964
      },
      "possession_diff_home": {
-      "n": 434,
-      "slope_per_sd": 71.0086395400683
+      "n": 435,
+      "slope_per_sd": 70.61459242261297
      },
      "scoring_opps_diff": {
-      "n": 434,
-      "slope_per_sd": 0.7114041814703798
+      "n": 435,
+      "slope_per_sd": 0.7104470089215427
      }
     }
    },
-   "settled": 434,
+   "settled": 435,
    "status": "REVIEW_REQUIRED"
   },
   "CFB-MODEL-PROS-001": {
@@ -72,11 +72,11 @@
    "observed": 424,
    "primary_metric": {
     "ci95": [
-     -0.42313309734450866,
-     0.4323692558631849
+     -0.42542825373794735,
+     0.43206560029690017
     ],
     "name": "mean_abs_error_difference_p0_minus_p1",
-    "value": 0.01950913313815104
+    "value": 0.01693045304577937
    },
    "secondary": {
     "favourite_tail_bias": {
@@ -96,17 +96,17 @@
       "p1": -14.59778790036405
      },
      "7_14": {
-      "n": 120,
-      "p0": -5.250516523788932,
-      "p1": -5.67875284781195
+      "n": 121,
+      "p0": -5.3063975795613585,
+      "p1": -5.739969563931519
      }
     },
-    "mean_sq_error_difference": 0.9515709305194561,
-    "p0_bias": -2.8513684964841226,
-    "p1_bias": -2.603153174293302,
-    "winner_brier_p1_minus_p0": -0.0032149928007534803
+    "mean_sq_error_difference": 0.8857615056608135,
+    "p0_bias": -2.8163130890106878,
+    "p1_bias": -2.566150512329686,
+    "winner_brier_p1_minus_p0": -0.0031462597102244146
    },
-   "settled": 423,
+   "settled": 424,
    "status": "REVIEW_REQUIRED"
   },
   "CFB-PROS-003": {
@@ -116,17 +116,17 @@
    "observed": 424,
    "primary_metric": {
     "ci95": [
-     -3.342106372700341,
-     2.264181440491491
+     -3.3888269457212234,
+     2.2382201824092873
     ],
     "name": "b1_points_per_sd_x_rd_given_efficiency_vs_p0",
-    "value": -0.4606226704691388
+    "value": -0.49362522079183174
    },
    "secondary": {
-    "market_b1_vs_kalshi_centre": 0.24795675884981452,
-    "n_with_kalshi_centre": 328
+    "market_b1_vs_kalshi_centre": 0.29543876321606666,
+    "n_with_kalshi_centre": 329
    },
-   "settled": 423,
+   "settled": 424,
    "status": "REJECTED"
   }
  }
