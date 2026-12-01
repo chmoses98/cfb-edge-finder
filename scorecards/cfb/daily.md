@@ -1,8 +1,8 @@
 ## CFB projection scorecard — last 7 days
 
-Generated 2026-11-29T20:27:58Z. Research only; nothing here is a betting signal.
+Generated 2026-12-01T01:58:01Z. Research only; nothing here is a betting signal.
 
-Archived pregame forecasts: 52889 across 381 games. Settled: 23076 (void/DNP 174, stat corrections 321).
+Archived pregame forecasts: 53511 across 391 games. Settled: 23076 (void/DNP 174, stat corrections 321).
 
 | Stat | Model | n (games) | MAE | Bias | CRPS | 80% range caught | vs incumbent (CRPS) |
 |---|---|---|---|---|---|---|---|
