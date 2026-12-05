@@ -1,18 +1,18 @@
 # CFB Script Engine — prospective report
 
-Publications: 951 game(s), 49499 ledger row(s). Settled: 531.
+Publications: 951 game(s), 49504 ledger row(s). Settled: 533.
 
 ## Script accuracy
 
-- PRIMARY described the game: 0.162
-- PRIMARY or SECONDARY: 0.1996
-- Any published script: 0.258
+- PRIMARY described the game: 0.1614
+- PRIMARY or SECONDARY: 0.1989
+- Any published script: 0.257
 
 | PRIMARY archetype | games | described | sample |
 |---|---|---|---|
-| AWAY_CONTROL | 97 | 0.1856 | ok |
+| AWAY_CONTROL | 98 | 0.1837 | ok |
 | COMPETITIVE_GRIND | 54 | 0.1852 | ok |
-| COMPETITIVE_SHOOTOUT | 32 | 0.1562 | ok |
+| COMPETITIVE_SHOOTOUT | 33 | 0.1515 | ok |
 | COMPETITIVE_TOSSUP | 51 | 0.4902 | ok |
 | EXPLOSIVE_UPSET | 9 | 0.1111 | insufficient |
 | FAVORITE_PULLS_AWAY | 29 | 0.2069 | insufficient |
@@ -25,24 +25,24 @@ Publications: 951 game(s), 49499 ledger row(s). Settled: 531.
 
 | group | tier | n | win rate | P/L per contract |
 |---|---|---|---|---|
-| MULTI_SCRIPT | ALL | 2055 | 0.7908 | -0.0624 |
-| MULTI_SCRIPT | HIGH | 1066 | 0.7749 | -0.0776 |
+| MULTI_SCRIPT | ALL | 2075 | 0.7899 | -0.0628 |
+| MULTI_SCRIPT | HIGH | 1086 | 0.7735 | -0.078 |
 | MULTI_SCRIPT | MEDIUM | 39 | 0.9487 | 0.0566 |
 | MULTI_SCRIPT | LOW | 950 | 0.8021 | -0.0502 |
-| BEST_EXPRESSION | ALL | 530 | 0.7887 | -0.0469 |
-| BEST_EXPRESSION | HIGH | 288 | 0.7847 | -0.0489 |
+| BEST_EXPRESSION | ALL | 534 | 0.7884 | -0.0465 |
+| BEST_EXPRESSION | HIGH | 292 | 0.7842 | -0.0483 |
 | BEST_EXPRESSION | MEDIUM | 28 | 0.6786 | -0.1743 |
 | BEST_EXPRESSION | LOW | 214 | 0.8084 | -0.0275 |
-| SINGLE_SCRIPT | ALL | 3380 | 0.6899 | -0.0308 |
-| SINGLE_SCRIPT | HIGH | 1766 | 0.7106 | -0.0239 |
+| SINGLE_SCRIPT | ALL | 3404 | 0.6901 | -0.0306 |
+| SINGLE_SCRIPT | HIGH | 1790 | 0.7106 | -0.0238 |
 | SINGLE_SCRIPT | MEDIUM | 144 | 0.7222 | -0.044 |
 | SINGLE_SCRIPT | LOW | 1470 | 0.6619 | -0.0377 |
-| AGGRESSIVE | ALL | 5556 | 0.5774 | -0.0369 |
-| AGGRESSIVE | HIGH | 2934 | 0.5719 | -0.0351 |
+| AGGRESSIVE | ALL | 5604 | 0.5762 | -0.0373 |
+| AGGRESSIVE | HIGH | 2982 | 0.5698 | -0.0358 |
 | AGGRESSIVE | MEDIUM | 190 | 0.6158 | 0.0259 |
 | AGGRESSIVE | LOW | 2432 | 0.581 | -0.044 |
-| CONTRADICTED | ALL | 5264 | 0.2608 | -0.0388 |
-| CONTRADICTED | HIGH | 2797 | 0.2581 | -0.0434 |
+| CONTRADICTED | ALL | 5308 | 0.2611 | -0.0384 |
+| CONTRADICTED | HIGH | 2841 | 0.2587 | -0.0424 |
 | CONTRADICTED | MEDIUM | 185 | 0.227 | -0.101 |
 | CONTRADICTED | LOW | 2282 | 0.2669 | -0.0283 |
 
