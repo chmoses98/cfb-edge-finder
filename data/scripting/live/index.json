@@ -1,13 +1,13 @@
 {
- "catalog_captured_at": "2026-12-05T20:28:28.056173Z",
+ "catalog_captured_at": "2026-12-05T21:28:21.710471Z",
  "counts": {
-  "KICKED_OFF_FROZEN": 12,
+  "KICKED_OFF_FROZEN": 14,
   "NO_SCRIPT_CLEARED_EVIDENCE": 1,
-  "SCRIPTS_GENERATED": 3,
+  "SCRIPTS_GENERATED": 1,
   "SINGLE_SCRIPT": 2
  },
  "football_manifest": {
-  "fetched_at": "2026-12-05T20:52:05Z",
+  "fetched_at": "2026-12-05T21:33:23Z",
   "games_in_log": 898,
   "play_log_coverage": 1.0
  },
@@ -31,7 +31,7 @@
    "status": "KICKED_OFF_FROZEN"
   },
   "26DEC05INDUCLA": {
-   "artifact_hash": "f05082745e9955b565a1a1a914f8aa7e3842cd2d37f629c87894730542c202f9",
+   "artifact_hash": "5a114b8938b6e9c56d20f7cde2e8407b8e80fe824d574438b56ba6765ad5ed9c",
    "data_confidence": "HIGH",
    "expressions_mapped": 146,
    "freshness": "FRESH",
@@ -42,7 +42,7 @@
    "status": "SINGLE_SCRIPT",
    "survivors": 2,
    "v2": {
-    "claims_artifact_hash": "f8c12ca04e1bc2871a508c636854cddd368eee0ad79dd94aef7bf0ce16f228e9",
+    "claims_artifact_hash": "5566fb53c6fbb76b1f0cd29efa993d4214ad8749df7017dcc231777d787b961b",
     "control": null,
     "status": "CLAIMS_PUBLISHED"
    }
@@ -51,22 +51,7 @@
    "status": "KICKED_OFF_FROZEN"
   },
   "26DEC05MONTTARL": {
-   "artifact_hash": "44151b1cb378f4a0793793c4adbafc26ee0f2bda413188b73d64f9d15cc87032",
-   "data_confidence": "LOW",
-   "expressions_mapped": 108,
-   "freshness": "FRESH",
-   "identity": "PASS",
-   "scripts": [
-    "PRIMARY:COMPETITIVE_SHOOTOUT",
-    "DANGER:COMPETITIVE_GRIND"
-   ],
-   "status": "SCRIPTS_GENERATED",
-   "survivors": 9,
-   "v2": {
-    "claims_artifact_hash": "02dc80b46054fe0efdf35a45537f559a8394b6907e6e3802b38665d05db28af4",
-    "control": null,
-    "status": "CLAIMS_PUBLISHED"
-   }
+   "status": "KICKED_OFF_FROZEN"
   },
   "26DEC05NAUSDAK": {
    "artifact_hash": "6fe45a0d40d9b11e129b900a93dd2033e26b1ea4e31cb6fc2ca8bf05c987b756",
@@ -87,23 +72,7 @@
    "status": "KICKED_OFF_FROZEN"
   },
   "26DEC05TEXUGA": {
-   "artifact_hash": "818cdbda359e94fdcc5721c0f9a00865b3ed3ad01aae3823aa25eab21e25d249",
-   "data_confidence": "HIGH",
-   "expressions_mapped": 144,
-   "freshness": "FRESH",
-   "identity": "PASS",
-   "scripts": [
-    "PRIMARY:HOME_CONTROL",
-    "SECONDARY:COMPETITIVE_GRIND",
-    "DANGER:UNDERDOG_HANGS_AROUND"
-   ],
-   "status": "SCRIPTS_GENERATED",
-   "survivors": 8,
-   "v2": {
-    "claims_artifact_hash": "4e875579a0b079eced702822f25034a3a03bb707309d63d055b8dab71a392703",
-    "control": "HOME_CONTROL_MODERATE",
-    "status": "CLAIMS_PUBLISHED"
-   }
+   "status": "KICKED_OFF_FROZEN"
   },
   "26DEC05TOLBUFF": {
    "status": "KICKED_OFF_FROZEN"
@@ -112,7 +81,7 @@
    "status": "KICKED_OFF_FROZEN"
   },
   "26DEC05UNTUTSA": {
-   "artifact_hash": "17ce3d0f1651233c18016ba7e727fd74bde2d3d87d9ed218d563c3d3e5c8dbd1",
+   "artifact_hash": "b89e3b7ac1df649daabaad2297cf052e01a13bef24bcf76843744a02c37e70e0",
    "data_confidence": "LOW",
    "expressions_mapped": 154,
    "freshness": "FRESH",
@@ -123,7 +92,7 @@
    "status": "SINGLE_SCRIPT",
    "survivors": 2,
    "v2": {
-    "claims_artifact_hash": "4cf6240738064138e1f23cf40b53a137a4c2a983f2566676f5d5b95495e2a467",
+    "claims_artifact_hash": "aa905acab49faeb892b0d6811a06952f42f735fa7f565e830fc2d0cab2b8faa6",
     "control": null,
     "status": "CLAIMS_PUBLISHED"
    }
@@ -135,7 +104,7 @@
    "status": "KICKED_OFF_FROZEN"
   },
   "26DEC12NAVYARMY": {
-   "artifact_hash": "32541d070242dedb52d2d0af75bfba4280b2b0a88cdf7f6dff80b06cd47e216e",
+   "artifact_hash": "6e751c4e498ba6a125d0837c80c788890a32030e9d16e17b21fb5384be90eaa7",
    "data_confidence": "HIGH",
    "expressions_mapped": 94,
    "freshness": "FRESH",
@@ -147,16 +116,16 @@
    "status": "SCRIPTS_GENERATED",
    "survivors": 8,
    "v2": {
-    "claims_artifact_hash": "f72f7b72fb02d12b523a8c195fa9d241317d625417f580b841dbb3ebca76c636",
+    "claims_artifact_hash": "0850b5ac138e21fe22bf9b53c00b07f449795d5f351bde7a44c000d0ecdae674",
     "control": "AWAY_CONTROL_MODERATE",
     "status": "CLAIMS_PUBLISHED"
    }
   }
  },
- "ledger_rows_written": 5,
+ "ledger_rows_written": 3,
  "methodology_version": "cfb-script-engine/1.3.0",
  "v2": {
-  "ledger_rows_written": 5,
+  "ledger_rows_written": 3,
   "methodology_version": "cfb-script-engine/2.0.0",
   "status": "SHADOW"
  }
