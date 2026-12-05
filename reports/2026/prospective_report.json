@@ -22,10 +22,7 @@
   "windows_closed": 10
  },
  "population": {
-  "awaiting_kickoff": {
-   "HOME_CONTROL_MODERATE": 1,
-   "NO_CONTROL": 1
-  },
+  "awaiting_kickoff": {},
   "by_strength": {
    "MODERATE": 76,
    "NO_CONTROL": 192,
@@ -3167,27 +3164,27 @@
    "wins": 50
   },
   "H2": {
-   "break_even": 0.7633,
+   "break_even": 0.7632,
    "checkpoint": {
     "next": "MEANINGFUL_EARLY_SAMPLE",
     "next_at_n": 30,
     "reached": "INTERIM_RESEARCH_READ",
     "reached_at_n": 20
    },
-   "fee_adjusted_pnl": -4.03,
+   "fee_adjusted_pnl": -3.79,
    "id": "H2_STRONG_CONTROL_BELOW_85_UNDERPERFORMS",
    "losses": 9,
-   "mean_entry": 0.7448,
-   "n": 21,
-   "realized_minus_break_even": -0.1919,
-   "roi": -0.2514,
+   "mean_entry": 0.7445,
+   "n": 22,
+   "realized_minus_break_even": -0.1723,
+   "roi": -0.2257,
    "roi_ci95": [
-    -0.5092,
-    -0.0074
+    -0.4888,
+    0.0107
    ],
    "underperforming_so_far": true,
-   "win_rate": 0.5714,
-   "wins": 12
+   "win_rate": 0.5909,
+   "wins": 13
   },
   "moderate_status": {
    "capture_coverage_healthy": true,
@@ -3198,29 +3195,29 @@
    "source": "AUTOMATIC_GATE",
    "status": "REVIEW_REQUIRED"
   },
-  "settled_rows": 137,
+  "settled_rows": 138,
   "strong": {
-   "break_even": 0.8645,
-   "fee_adjusted_pnl": -7.6,
+   "break_even": 0.8629,
+   "fee_adjusted_pnl": -7.36,
    "football": {
-    "n": 64,
+    "n": 65,
     "wilson95": [
-     0.6318,
-     0.8399
+     0.6369,
+     0.8424
     ],
-    "win_rate": 0.75,
-    "wins": 48
+    "win_rate": 0.7538,
+    "wins": 49
    },
    "losses": 16,
-   "mean_entry": 0.8516,
-   "n": 62,
-   "roi": -0.1418,
+   "mean_entry": 0.8498,
+   "n": 63,
+   "roi": -0.1354,
    "roi_ci95": [
-    -0.268,
-    -0.0282
+    -0.259,
+    -0.0207
    ],
-   "win_rate": 0.7419,
-   "wins": 46
+   "win_rate": 0.746,
+   "wins": 47
   }
  }
 }
