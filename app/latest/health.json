@@ -1,16 +1,16 @@
 {
   "bet_authority": "RESEARCH_ONLY",
-  "commit_sha": "d9ea4b4fec9470b4ea409451f944e09bc29c9661",
+  "commit_sha": "b544229443cd3dc282fa98c7ba4f2fe93067e0f9",
   "components": {
     "export": {
       "age_seconds": 0.0,
-      "as_of": "2026-12-05T03:45:51Z",
+      "as_of": "2026-12-05T11:25:15Z",
       "detail": null,
       "status": "OK"
     },
     "market_data": {
-      "age_seconds": 599.0,
-      "as_of": "2026-12-05T03:35:52Z",
+      "age_seconds": 1115.0,
+      "as_of": "2026-12-05T11:06:40Z",
       "detail": null,
       "status": "OK"
     },
@@ -21,34 +21,34 @@
       "status": "NOT_APPLICABLE"
     },
     "router": {
-      "age_seconds": 543914.0,
+      "age_seconds": 571478.0,
       "as_of": "2026-11-28T20:40:37Z",
       "detail": null,
       "status": "STALE"
     },
     "settlement": {
-      "age_seconds": 510731.0,
+      "age_seconds": 538295.0,
       "as_of": "2026-11-29T05:53:40Z",
       "detail": null,
       "status": "STALE"
     }
   },
-  "data_age_seconds": 599.0,
+  "data_age_seconds": 1115.0,
   "errors": [],
   "freshness_status": "FRESH",
-  "generated_at": "2026-12-05T03:45:51Z",
+  "generated_at": "2026-12-05T11:25:15Z",
   "kind": "health",
-  "last_export_attempt": "2026-12-05T03:45:51Z",
-  "last_market_capture": "2026-12-05T03:35:52Z",
+  "last_export_attempt": "2026-12-05T11:25:15Z",
+  "last_market_capture": "2026-12-05T11:06:40Z",
   "last_model_generated": null,
-  "last_successful_run": "2026-12-05T03:45:51Z",
+  "last_successful_run": "2026-12-05T11:25:15Z",
   "market_data_status": "OK",
   "model_status": "NOT_APPLICABLE",
-  "next_scheduled_run": "2026-12-05T04:15:51Z",
+  "next_scheduled_run": "2026-12-05T11:55:15Z",
   "overall_status": "RESEARCH_ONLY",
-  "payload_run_id": "run_1b003f4e61134db3af71",
+  "payload_run_id": "run_c9e87ce0e52b6c3894b8",
   "router_status": "STALE",
-  "run_id": "run_1b003f4e61134db3af71",
+  "run_id": "run_c9e87ce0e52b6c3894b8",
   "schema_version": "edge_finder.app.v1",
   "settlement_status": "STALE",
   "sport": "CFB",
@@ -83,7 +83,7 @@
     }
   },
   "warnings": [
-    "30 market(s) carry family 'unknown' (kept, not dropped)",
+    "24 market(s) carry family 'unknown' (kept, not dropped)",
     "356 wager(s) reference games no longer on the catalog board (market stubs emitted)"
   ]
 }
