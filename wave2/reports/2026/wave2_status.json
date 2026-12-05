@@ -18,7 +18,7 @@
   "system_failures": 82
  },
  "kind": "PROSPECTIVE research state only: no recommendation, no sizing, not read by SIFT.",
- "last_ledger_row_at": "2026-12-05T03:45:24Z",
+ "last_ledger_row_at": "2026-12-05T05:45:24Z",
  "never_emitted": [
   "EDGE_CONFIRMED"
  ],
@@ -44,7 +44,7 @@
    },
    "next_read": {
     "at_n": 200,
-    "remaining": 87,
+    "remaining": 86,
     "state": "INTERIM"
    },
    "observation_reasons": {
@@ -57,55 +57,55 @@
     "EXCLUDED_PROTOCOL": 750,
     "PENDING": 151
    },
-   "settlement_pending": 3,
+   "settlement_pending": 2,
    "summary": {
     "ats_like": {
      "losses": 57,
      "pushes": 1,
-     "rate": 0.49107142857142855,
+     "rate": 0.49557522123893805,
      "rate_ci95": [
-      0.40033026234428093,
-      0.5824047617104859
+      0.4050633172767508,
+      0.5863780768132133
      ],
-     "wins": 55
+     "wins": 56
     },
     "economics": {
-     "fee_adjusted_pnl": -3.38,
-     "hits": 56,
-     "mean_price": 0.5054867256637168,
-     "n": 113,
+     "fee_adjusted_pnl": -2.91,
+     "hits": 57,
+     "mean_price": 0.5055263157894736,
+     "n": 114,
      "roi_ci95_bootstrap": [
-      -0.22624379154470417,
-      0.12228275739562276
+      -0.21862336346633418,
+      0.12480607899489127
      ],
-     "roi_on_outlay": -0.05692152239811387,
+     "roi_on_outlay": -0.048572859288933436,
      "unavailable": 0
     },
     "home_away": {
-     "away": 64,
+     "away": 65,
      "home": 49
     },
-    "n": 113,
-    "outright_win_rate": 0.6371681415929203,
+    "n": 114,
+    "outright_win_rate": 0.631578947368421,
     "residual": {
      "ci95_bootstrap": [
-      -2.625009867256637,
-      3.213638473451328
+      -2.6307939035087715,
+      3.1325754166666666
      ],
-     "mean": 0.21833539823008857,
-     "median": -0.0625,
-     "positive_rate": 0.48672566371681414,
+     "mean": 0.21788245614035093,
+     "median": -0.03125,
+     "positive_rate": 0.49122807017543857,
      "positive_rate_ci95": [
-      0.3965321831240263,
-      0.5777919991458662
+      0.4012521423635062,
+      0.5817759020954208
      ],
      "quantiles": {
-      "10": -19.67776,
-      "25": -10.6875,
-      "75": 10.0,
-      "90": 19.469019999999993
+      "10": -19.655540000000002,
+      "25": -10.578125,
+      "75": 9.95,
+      "90": 19.274980000000003
      },
-     "sd": 15.782801145957675
+     "sd": 15.712811296334044
     },
     "verdict": "INTERIM"
    }
