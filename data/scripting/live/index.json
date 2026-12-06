@@ -1,20 +1,16 @@
 {
- "catalog_captured_at": "2026-12-05T23:59:08.534971Z",
+ "catalog_captured_at": "2026-12-06T00:29:14.296787Z",
  "counts": {
-  "KICKED_OFF_FROZEN": 13,
+  "KICKED_OFF_FROZEN": 14,
   "NO_SCRIPT_CLEARED_EVIDENCE": 1,
-  "SCRIPTS_GENERATED": 1,
-  "SINGLE_SCRIPT": 2
+  "SCRIPTS_GENERATED": 1
  },
  "football_manifest": {
-  "fetched_at": "2026-12-06T00:19:09Z",
-  "games_in_log": 898,
+  "fetched_at": "2026-12-06T00:59:15Z",
+  "games_in_log": 899,
   "play_log_coverage": 1.0
  },
  "games": {
-  "26DEC04LTGASO": {
-   "status": "KICKED_OFF_FROZEN"
-  },
   "26DEC04NDSUUNM": {
    "status": "KICKED_OFF_FROZEN"
   },
@@ -28,21 +24,7 @@
    "status": "KICKED_OFF_FROZEN"
   },
   "26DEC05INDUCLA": {
-   "artifact_hash": "3bc325654bef544c66126b28f8d2b075c193efebdd226133f69c518e93588043",
-   "data_confidence": "HIGH",
-   "expressions_mapped": 146,
-   "freshness": "FRESH",
-   "identity": "RESOLVED",
-   "scripts": [
-    "PRIMARY:COMPETITIVE_GRIND"
-   ],
-   "status": "SINGLE_SCRIPT",
-   "survivors": 2,
-   "v2": {
-    "claims_artifact_hash": "330739821f85b6ea2593a86621d940adb35cbda0d758662e4c98f21ecd0e06fe",
-    "control": null,
-    "status": "CLAIMS_PUBLISHED"
-   }
+   "status": "KICKED_OFF_FROZEN"
   },
   "26DEC05LEHSFA": {
    "status": "KICKED_OFF_FROZEN"
@@ -78,21 +60,7 @@
    "status": "KICKED_OFF_FROZEN"
   },
   "26DEC05UNTUTSA": {
-   "artifact_hash": "6076fd477fbf602b4deb826aead94706935c668168092e99763636df8634ae29",
-   "data_confidence": "LOW",
-   "expressions_mapped": 154,
-   "freshness": "FRESH",
-   "identity": "PASS",
-   "scripts": [
-    "PRIMARY:COMPETITIVE_SHOOTOUT"
-   ],
-   "status": "SINGLE_SCRIPT",
-   "survivors": 2,
-   "v2": {
-    "claims_artifact_hash": "6781ec6dc5efb90bef13c2b9885de61d75aafd74637265deb1542c2eb8c4ced1",
-    "control": null,
-    "status": "CLAIMS_PUBLISHED"
-   }
+   "status": "KICKED_OFF_FROZEN"
   },
   "26DEC05WAKEMIA": {
    "status": "KICKED_OFF_FROZEN"
@@ -101,7 +69,7 @@
    "status": "KICKED_OFF_FROZEN"
   },
   "26DEC12NAVYARMY": {
-   "artifact_hash": "73f5830b64f5d5513d8239032715d5aba43996e2bad1fe1505a226772d6f19fa",
+   "artifact_hash": "3ccab67a76dda5421e26a653edcd1fea343f851504cfc1ccab1741e82be743be",
    "data_confidence": "HIGH",
    "expressions_mapped": 94,
    "freshness": "FRESH",
@@ -113,16 +81,16 @@
    "status": "SCRIPTS_GENERATED",
    "survivors": 8,
    "v2": {
-    "claims_artifact_hash": "6f877e1bcb5f910d28c063cfcc2cebeb63bc56e23065d0875ff41fa990e8f7d6",
+    "claims_artifact_hash": "fe6f6bd24036450678a2332a16fa8f79077a30082f927de809a41e5656b15449",
     "control": "AWAY_CONTROL_MODERATE",
     "status": "CLAIMS_PUBLISHED"
    }
   }
  },
- "ledger_rows_written": 6,
+ "ledger_rows_written": 1,
  "methodology_version": "cfb-script-engine/1.3.0",
  "v2": {
-  "ledger_rows_written": 6,
+  "ledger_rows_written": 1,
   "methodology_version": "cfb-script-engine/2.0.0",
   "status": "SHADOW"
  }
