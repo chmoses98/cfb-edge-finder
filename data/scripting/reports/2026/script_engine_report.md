@@ -1,6 +1,6 @@
 # CFB Script Engine — prospective report
 
-Publications: 956 game(s), 49546 ledger row(s). Settled: 536.
+Publications: 956 game(s), 49547 ledger row(s). Settled: 536.
 
 ## Script accuracy
 
