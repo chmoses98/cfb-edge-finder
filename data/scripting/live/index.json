@@ -1,13 +1,13 @@
 {
- "catalog_captured_at": "2026-12-06T06:15:31.821869Z",
+ "catalog_captured_at": "2026-12-06T08:09:23.881717Z",
  "counts": {
   "KICKED_OFF_FROZEN": 12,
   "NO_SCRIPT_CLEARED_EVIDENCE": 2,
   "SCRIPTS_GENERATED": 1,
-  "SINGLE_SCRIPT": 2
+  "SINGLE_SCRIPT": 3
  },
  "football_manifest": {
-  "fetched_at": "2026-12-06T07:49:57Z",
+  "fetched_at": "2026-12-06T08:29:57Z",
   "games_in_log": 901,
   "play_log_coverage": 1.0
  },
@@ -66,7 +66,7 @@
    }
   },
   "26DEC12NAVYARMY": {
-   "artifact_hash": "57bc2cc271acdee18af404b62653bd2e006d498bc8f0d37992e9bbe2fc55c75a",
+   "artifact_hash": "c9720077e34b52fdf469923ec94fe9bc0f86dc3e63bd6e3adb74e96a24ec2a9b",
    "data_confidence": "HIGH",
    "expressions_mapped": 94,
    "freshness": "FRESH",
@@ -78,7 +78,7 @@
    "status": "SCRIPTS_GENERATED",
    "survivors": 8,
    "v2": {
-    "claims_artifact_hash": "c9f4485b33285bf142739bb1b0aff95c557a8c4aaf92ea473be8c7c02b29fd87",
+    "claims_artifact_hash": "0dd55585c71ece7ed494ce10d8739c643c84102198c941927fbe0752d467ffe2",
     "control": "AWAY_CONTROL_MODERATE",
     "status": "CLAIMS_PUBLISHED"
    }
@@ -113,6 +113,23 @@
     "status": "NO_SUPPORTED_CLAIM"
    }
   },
+  "26DEC12SDAKTARL": {
+   "artifact_hash": "f2ca7137bf9535887aada1167966b2350321959c43c0e17cac926ab6ccccc2ff",
+   "data_confidence": "LOW",
+   "expressions_mapped": 4,
+   "freshness": "FRESH",
+   "identity": "PASS",
+   "scripts": [
+    "PRIMARY:COMPETITIVE_SHOOTOUT"
+   ],
+   "status": "SINGLE_SCRIPT",
+   "survivors": 0,
+   "v2": {
+    "claims_artifact_hash": "f0178fc6b8a9595a61c1a2c70d4f734601de8bd9064bea037c9547d67d6c7b2c",
+    "control": null,
+    "status": "CLAIMS_PUBLISHED"
+   }
+  },
   "26DEC12YSUSDST": {
    "artifact_hash": "9ace20fcb68b65dfb7773626a7abcd15060a37224c8b6a5b134407c02b402bc2",
    "data_confidence": "LOW",
@@ -131,10 +148,10 @@
    }
   }
  },
- "ledger_rows_written": 1,
+ "ledger_rows_written": 2,
  "methodology_version": "cfb-script-engine/1.3.0",
  "v2": {
-  "ledger_rows_written": 1,
+  "ledger_rows_written": 2,
   "methodology_version": "cfb-script-engine/2.0.0",
   "status": "SHADOW"
  }
