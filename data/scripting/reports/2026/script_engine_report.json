@@ -8,16 +8,16 @@
  "expression_performance": {
   "AGGRESSIVE": {
    "ALL": {
-    "expressions": 5631,
-    "profit_per_contract": -0.037,
+    "expressions": 5663,
+    "profit_per_contract": -0.0369,
     "sample": "ok",
-    "win_rate": 0.577
+    "win_rate": 0.5765
    },
    "HIGH": {
-    "expressions": 3009,
-    "profit_per_contract": -0.0353,
+    "expressions": 3041,
+    "profit_per_contract": -0.0351,
     "sample": "ok",
-    "win_rate": 0.5713
+    "win_rate": 0.5705
    },
    "LOW": {
     "expressions": 2432,
@@ -34,16 +34,16 @@
   },
   "BEST_EXPRESSION": {
    "ALL": {
-    "expressions": 536,
-    "profit_per_contract": -0.046,
+    "expressions": 538,
+    "profit_per_contract": -0.0465,
     "sample": "ok",
-    "win_rate": 0.7892
+    "win_rate": 0.7881
    },
    "HIGH": {
-    "expressions": 294,
-    "profit_per_contract": -0.0473,
+    "expressions": 296,
+    "profit_per_contract": -0.0481,
     "sample": "ok",
-    "win_rate": 0.7857
+    "win_rate": 0.7838
    },
    "LOW": {
     "expressions": 214,
@@ -60,16 +60,16 @@
   },
   "CONTRADICTED": {
    "ALL": {
-    "expressions": 5340,
-    "profit_per_contract": -0.0386,
+    "expressions": 5357,
+    "profit_per_contract": -0.0393,
     "sample": "ok",
-    "win_rate": 0.2607
+    "win_rate": 0.26
    },
    "HIGH": {
-    "expressions": 2873,
-    "profit_per_contract": -0.0427,
+    "expressions": 2890,
+    "profit_per_contract": -0.044,
     "sample": "ok",
-    "win_rate": 0.2579
+    "win_rate": 0.2567
    },
    "LOW": {
     "expressions": 2282,
@@ -112,16 +112,16 @@
   },
   "SINGLE_SCRIPT": {
    "ALL": {
-    "expressions": 3418,
-    "profit_per_contract": -0.0295,
+    "expressions": 3435,
+    "profit_per_contract": -0.0282,
     "sample": "ok",
-    "win_rate": 0.6913
+    "win_rate": 0.6926
    },
    "HIGH": {
-    "expressions": 1804,
-    "profit_per_contract": -0.0217,
+    "expressions": 1821,
+    "profit_per_contract": -0.0193,
     "sample": "ok",
-    "win_rate": 0.7129
+    "win_rate": 0.715
    },
    "LOW": {
     "expressions": 1470,
@@ -139,8 +139,8 @@
  },
  "finding_direction_accuracy": {
   "AWAY_DEFENSIVE_CONTROL": {
-   "described": 0.7821,
-   "games": 78,
+   "described": 0.7722,
+   "games": 79,
    "sample": "ok"
   },
   "AWAY_DISRUPTION_ADVANTAGE": {
@@ -199,8 +199,8 @@
    "sample": "ok"
   },
   "HOME_DEFENSIVE_CONTROL": {
-   "described": 0.7742,
-   "games": 93,
+   "described": 0.7766,
+   "games": 94,
    "sample": "ok"
   },
   "HOME_DISRUPTION_ADVANTAGE": {
@@ -219,8 +219,8 @@
    "sample": "ok"
   },
   "HOME_FINISHING_ADVANTAGE": {
-   "described": 0.7626,
-   "games": 139,
+   "described": 0.7643,
+   "games": 140,
    "sample": "ok"
   },
   "HOME_PASS_ADVANTAGE": {
@@ -229,8 +229,8 @@
    "sample": "ok"
   },
   "HOME_PASS_EXPLOSIVE_ADVANTAGE": {
-   "described": 0.6966,
-   "games": 89,
+   "described": 0.7,
+   "games": 90,
    "sample": "ok"
   },
   "HOME_RUSH_ADVANTAGE": {
@@ -262,15 +262,15 @@
  "not_a_claim_of_edge": "Expression performance is research-unit bookkeeping at recorded entry prices. It is not evidence of an edge until the sample supports it, and no stake is implied.",
  "publications": {
   "games": 951,
-  "rows": 49535
+  "rows": 49536
  },
  "schema_version": "cfb_script_engine_report/1.0.0",
  "script_accuracy": {
-  "any_script_described": 0.2584,
+  "any_script_described": 0.2579,
   "by_data_confidence": {
    "HIGH": {
-    "described": 0.1834,
-    "games": 289,
+    "described": 0.1828,
+    "games": 290,
     "sample": "ok"
    },
    "LOW": {
@@ -291,8 +291,8 @@
     "sample": "ok"
    },
    "COMPETITIVE_GRIND": {
-    "described": 0.1852,
-    "games": 54,
+    "described": 0.1818,
+    "games": 55,
     "sample": "ok"
    },
    "COMPETITIVE_SHOOTOUT": {
@@ -336,9 +336,9 @@
     "sample": "insufficient"
    }
   },
-  "games": 534,
-  "primary_described": 0.1629,
-  "primary_or_secondary_described": 0.2004,
+  "games": 535,
+  "primary_described": 0.1626,
+  "primary_or_secondary_described": 0.2,
   "realized_archetypes": {
    "AMBIGUOUS": 20,
    "AWAY_CONTROL": 76,
@@ -347,11 +347,11 @@
    "COMPETITIVE_TOSSUP": 121,
    "EXPLOSIVE_UPSET": 7,
    "FAVORITE_PULLS_AWAY": 100,
-   "HOME_CONTROL": 89,
+   "HOME_CONTROL": 90,
    "TURNOVER_DISRUPTION": 12
   }
  },
  "settled": {
-  "games": 534
+  "games": 535
  }
 }
