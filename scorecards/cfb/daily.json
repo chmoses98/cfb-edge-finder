@@ -2,28 +2,28 @@
  "alerts": [
   {
    "family": "carries",
-   "status": "WATCH",
-   "what": "CRPS 126% of historical holdout"
+   "status": "INSUFFICIENT",
+   "what": "45 settled forecasts (< 100)"
   },
   {
    "family": "game_total",
    "status": "INSUFFICIENT",
-   "what": "22 settled forecasts (< 100)"
+   "what": "13 settled forecasts (< 100)"
   },
   {
    "family": "margin",
    "status": "INSUFFICIENT",
-   "what": "22 settled forecasts (< 100)"
+   "what": "13 settled forecasts (< 100)"
   },
   {
    "family": "passing_attempts",
    "status": "INSUFFICIENT",
-   "what": "28 settled forecasts (< 100)"
+   "what": "11 settled forecasts (< 100)"
   },
   {
    "family": "passing_yards",
    "status": "INSUFFICIENT",
-   "what": "28 settled forecasts (< 100)"
+   "what": "11 settled forecasts (< 100)"
   },
   {
    "family": "receiving_yards",
@@ -37,25 +37,25 @@
   },
   {
    "family": "rushing_yards",
-   "status": "WATCH",
-   "what": "CRPS 110% of historical holdout"
+   "status": "INSUFFICIENT",
+   "what": "45 settled forecasts (< 100)"
   },
   {
    "family": "team_points",
    "status": "INSUFFICIENT",
-   "what": "44 settled forecasts (< 100)"
+   "what": "26 settled forecasts (< 100)"
   }
  ],
  "authority": "research_only",
  "capture": {
-  "forecasts_archived": 53749,
+  "forecasts_archived": 53766,
   "games": 391,
   "projection": {
-   "availability_coverage": 0.088,
+   "availability_coverage": 0.0935,
    "availability_newest_age_minutes": 0.0,
    "participation_counts_players": {
-    "LIKELY_ACTIVE": 24,
-    "UNVERIFIED": 146
+    "LIKELY_ACTIVE": 16,
+    "UNVERIFIED": 90
    }
   }
  },
@@ -64,25 +64,25 @@
    "family": "carries",
    "models": [
     {
-     "bias": 0.04285935411300417,
+     "bias": -0.24451191530038213,
      "bias_ci95": [
-      -0.5203291176613234,
-      0.6126551032068643
+      -0.9234897880817919,
+      0.2528309120367761
      ],
-     "cover_50": 0.44029850746268656,
-     "cover_80": 0.7238805970149254,
-     "cover_90": 0.8059701492537313,
-     "crps": 3.5102904237552672,
-     "mae": 4.9327798220295,
-     "mean_actual": 7.470149253731344,
+     "cover_50": 0.5555555555555556,
+     "cover_80": 0.8888888888888888,
+     "cover_90": 0.9333333333333333,
+     "crps": 2.343877031373079,
+     "mae": 3.2796378873327816,
+     "mean_actual": 7.911111111111111,
      "model_id": "pf-cfb",
      "model_role": "challenger",
-     "n": 134,
-     "n_games": 17,
+     "n": 45,
+     "n_games": 6,
      "outcome_type": "continuous_or_count",
-     "pit_var_ratio": 1.163942279425486,
+     "pit_var_ratio": 0.8188838449258203,
      "primary_metric": "crps",
-     "rmse": 7.152207746688207
+     "rmse": 4.197775532736197
     }
    ],
    "outcome_type": "continuous_or_count",
@@ -92,41 +92,41 @@
    "family": "game_total",
    "models": [
     {
-     "bias": -1.7066186026293444,
+     "bias": -0.18288789313708081,
      "bias_ci95": [
-      -7.215335564730526,
-      3.662737267862712
+      -5.554184840446655,
+      5.260879652226484
      ],
-     "cover_50": 0.5909090909090909,
-     "cover_80": 0.9090909090909091,
-     "cover_90": 0.9090909090909091,
-     "crps": 7.869319227165341,
-     "mae": 11.061764220979843,
-     "mean_actual": 54.09090909090909,
+     "cover_50": 0.5384615384615384,
+     "cover_80": 1.0,
+     "cover_90": 1.0,
+     "crps": 6.667639611503588,
+     "mae": 9.835107423539087,
+     "mean_actual": 51.92307692307692,
      "model_id": "pf-cfb",
      "model_role": "challenger",
-     "n": 22,
-     "n_games": 22,
+     "n": 13,
+     "n_games": 13,
      "outcome_type": "continuous_or_count",
-     "pit_var_ratio": 0.7863139906103848,
+     "pit_var_ratio": 0.7235843960009181,
      "primary_metric": "crps",
-     "rmse": 13.907813888993136
+     "rmse": 10.928090231207117
     },
     {
-     "bias": -1.2954545454545459,
+     "bias": 0.24615384615384636,
      "bias_ci95": [
-      -6.517840909090909,
-      4.165454545454543
+      -5.673269230769232,
+      5.867884615384614
      ],
-     "mae": 10.913636363636362,
-     "mean_actual": 54.09090909090909,
+     "mae": 9.938461538461537,
+     "mean_actual": 51.92307692307692,
      "model_id": "script-engine-scoring-baseline",
      "model_role": "incumbent",
-     "n": 22,
-     "n_games": 22,
+     "n": 13,
+     "n_games": 13,
      "outcome_type": "continuous_or_count",
      "primary_metric": "mae",
-     "rmse": 13.335104049087882
+     "rmse": 11.136772077567732
     }
    ],
    "outcome_type": "continuous_or_count",
@@ -134,17 +134,17 @@
     "ambiguous_keys": 0,
     "mae_diff": {
      "ci95": [
-      -1.405440930814142,
-      1.5750466992547525
+      -2.4790278536623154,
+      2.4221040619949923
      ],
-     "mean_diff": 0.1481278573434766,
-     "n_clusters": 22,
-     "n_obs": 22,
-     "se": 0.7704009643693945,
-     "z": 0.19227371744624627
+     "mean_diff": -0.10335411492245164,
+     "n_clusters": 13,
+     "n_obs": 13,
+     "se": 1.3385643728588075,
+     "z": -0.07721265933719386
     },
-    "n": 22,
-    "n_games": 22,
+    "n": 13,
+    "n_games": 13,
     "primary_metric": "mae"
    },
    "scoring_version": "1.3.0"
@@ -153,41 +153,41 @@
    "family": "margin",
    "models": [
     {
-     "bias": 2.2749178643481933,
+     "bias": 2.1672803072944524,
      "bias_ci95": [
-      -4.3627869357526565,
-      7.888502164530519
+      -5.739689042182817,
+      9.570702978377371
      ],
-     "cover_50": 0.5909090909090909,
-     "cover_80": 0.7727272727272727,
-     "cover_90": 0.8636363636363636,
-     "crps": 8.425290730904504,
-     "mae": 11.231302952678051,
-     "mean_actual": 3.6363636363636362,
+     "cover_50": 0.5384615384615384,
+     "cover_80": 0.8461538461538461,
+     "cover_90": 0.9230769230769231,
+     "crps": 8.104434390648075,
+     "mae": 12.259517880306841,
+     "mean_actual": 4.384615384615385,
      "model_id": "pf-cfb",
      "model_role": "challenger",
-     "n": 22,
-     "n_games": 22,
+     "n": 13,
+     "n_games": 13,
      "outcome_type": "continuous_or_count",
-     "pit_var_ratio": 0.883559878447667,
+     "pit_var_ratio": 0.9854422653772144,
      "primary_metric": "crps",
-     "rmse": 14.998801479908128
+     "rmse": 13.973163261213005
     },
     {
-     "bias": 2.186363636363637,
+     "bias": 1.4230769230769231,
      "bias_ci95": [
-      -4.3752272727272725,
-      7.774999999999999
+      -5.027115384615385,
+      9.038461538461538
      ],
-     "mae": 10.94090909090909,
-     "mean_actual": 3.6363636363636362,
+     "mae": 10.346153846153847,
+     "mean_actual": 4.384615384615385,
      "model_id": "script-engine-scoring-baseline",
      "model_role": "incumbent",
-     "n": 22,
-     "n_games": 22,
+     "n": 13,
+     "n_games": 13,
      "outcome_type": "continuous_or_count",
      "primary_metric": "mae",
-     "rmse": 14.040282954931692
+     "rmse": 12.919841627988623
     }
    ],
    "outcome_type": "continuous_or_count",
@@ -195,17 +195,17 @@
     "ambiguous_keys": 0,
     "mae_diff": {
      "ci95": [
-      -1.020068218734857,
-      1.6590197668740707
+      0.3694975204729975,
+      3.5043699946584774
      ],
-     "mean_diff": 0.29039386176896187,
-     "n_clusters": 22,
-     "n_obs": 22,
-     "se": 0.7033877299605467,
-     "z": 0.41285033758727946
+     "mean_diff": 1.913364034152996,
+     "n_clusters": 13,
+     "n_obs": 13,
+     "se": 0.8242530712384109,
+     "z": 2.3213307913772585
     },
-    "n": 22,
-    "n_games": 22,
+    "n": 13,
+    "n_games": 13,
     "primary_metric": "mae"
    },
    "scoring_version": "1.3.0"
@@ -214,25 +214,25 @@
    "family": "passing_attempts",
    "models": [
     {
-     "bias": -1.7253882841015336,
+     "bias": -2.6138502058969673,
      "bias_ci95": [
-      -4.4097406452088315,
-      2.103718874246365
+      -6.041641281764046,
+      0.7577840357255458
      ],
-     "cover_50": 0.6428571428571429,
-     "cover_80": 0.8214285714285714,
-     "cover_90": 0.9285714285714286,
-     "crps": 5.207379080325168,
-     "mae": 6.896083988227811,
-     "mean_actual": 30.035714285714285,
+     "cover_50": 0.7272727272727273,
+     "cover_80": 0.7272727272727273,
+     "cover_90": 0.9090909090909091,
+     "crps": 5.824617725767886,
+     "mae": 8.010831553388316,
+     "mean_actual": 30.727272727272727,
      "model_id": "pf-cfb",
      "model_role": "challenger",
-     "n": 28,
-     "n_games": 16,
+     "n": 11,
+     "n_games": 6,
      "outcome_type": "continuous_or_count",
-     "pit_var_ratio": 0.7170692381768522,
+     "pit_var_ratio": 0.8707114831201918,
      "primary_metric": "crps",
-     "rmse": 9.812053142963787
+     "rmse": 10.592950443290535
     }
    ],
    "outcome_type": "continuous_or_count",
@@ -242,25 +242,25 @@
    "family": "passing_yards",
    "models": [
     {
-     "bias": -32.698392453590465,
+     "bias": -59.23333739557132,
      "bias_ci95": [
-      -63.07692028212015,
-      5.193018017513469
+      -105.71550412922362,
+      -16.466737860113977
      ],
-     "cover_50": 0.6071428571428571,
-     "cover_80": 0.7857142857142857,
-     "cover_90": 0.8571428571428571,
-     "crps": 52.19684679991456,
-     "mae": 71.48896607988662,
-     "mean_actual": 233.92857142857142,
+     "cover_50": 0.6363636363636364,
+     "cover_80": 0.7272727272727273,
+     "cover_90": 0.8181818181818182,
+     "crps": 56.87302977914569,
+     "mae": 79.09785058679722,
+     "mean_actual": 254.45454545454547,
      "model_id": "pf-cfb",
      "model_role": "challenger",
-     "n": 28,
-     "n_games": 16,
+     "n": 11,
+     "n_games": 6,
      "outcome_type": "continuous_or_count",
-     "pit_var_ratio": 0.7931568276270945,
+     "pit_var_ratio": 0.6119871175181942,
      "primary_metric": "crps",
-     "rmse": 92.27428370485863
+     "rmse": 98.05804449639653
     }
    ],
    "outcome_type": "continuous_or_count",
@@ -270,25 +270,25 @@
    "family": "receiving_yards",
    "models": [
     {
-     "bias": -1.0027731991257762,
+     "bias": -4.73151273122514,
      "bias_ci95": [
-      -4.5563822813678865,
-      1.9515152064266856
+      -12.202104123282883,
+      0.16436597237578002
      ],
-     "cover_50": 0.5395189003436426,
-     "cover_80": 0.7972508591065293,
-     "cover_90": 0.9175257731958762,
-     "crps": 12.963374377524763,
-     "mae": 18.820743058710324,
-     "mean_actual": 24.9106529209622,
+     "cover_50": 0.4716981132075472,
+     "cover_80": 0.7452830188679245,
+     "cover_90": 0.8962264150943396,
+     "crps": 13.32013416660427,
+     "mae": 17.635814686082327,
+     "mean_actual": 28.11320754716981,
      "model_id": "pf-cfb",
      "model_role": "challenger",
-     "n": 291,
-     "n_games": 17,
+     "n": 106,
+     "n_games": 6,
      "outcome_type": "continuous_or_count",
-     "pit_var_ratio": 0.9722303438131042,
+     "pit_var_ratio": 1.0558766788070388,
      "primary_metric": "crps",
-     "rmse": 27.00715235065183
+     "rmse": 27.10593366243523
     }
    ],
    "outcome_type": "continuous_or_count",
@@ -298,25 +298,25 @@
    "family": "receptions",
    "models": [
     {
-     "bias": 0.03124248933271783,
+     "bias": -0.17309759383032902,
      "bias_ci95": [
-      -0.17400130789326154,
-      0.23228922583294648
+      -0.46478169763634886,
+      0.03262596432422215
      ],
-     "cover_50": 0.5154639175257731,
-     "cover_80": 0.8316151202749141,
-     "cover_90": 0.9106529209621993,
-     "crps": 0.9003630505057068,
-     "mae": 1.3348133824001402,
-     "mean_actual": 1.9450171821305842,
+     "cover_50": 0.49056603773584906,
+     "cover_80": 0.7735849056603774,
+     "cover_90": 0.8584905660377359,
+     "crps": 0.90285312846071,
+     "mae": 1.3085387473733843,
+     "mean_actual": 2.1320754716981134,
      "model_id": "pf-cfb",
      "model_role": "challenger",
-     "n": 291,
-     "n_games": 17,
+     "n": 106,
+     "n_games": 6,
      "outcome_type": "continuous_or_count",
-     "pit_var_ratio": 0.9743484410594269,
+     "pit_var_ratio": 1.0543120470902112,
      "primary_metric": "crps",
-     "rmse": 1.8110331595003621
+     "rmse": 1.7829577444169358
     }
    ],
    "outcome_type": "continuous_or_count",
@@ -326,25 +326,25 @@
    "family": "rushing_yards",
    "models": [
     {
-     "bias": 2.1576180331433332,
+     "bias": -0.19977104167373008,
      "bias_ci95": [
-      -2.53096602665191,
-      6.7649135229033295
+      -9.951719082180167,
+      6.3152552818496925
      ],
-     "cover_50": 0.4925373134328358,
-     "cover_80": 0.7910447761194029,
-     "cover_90": 0.9104477611940298,
-     "crps": 19.15904434168406,
-     "mae": 27.56467419689917,
-     "mean_actual": 31.48507462686567,
+     "cover_50": 0.5777777777777777,
+     "cover_80": 0.8888888888888888,
+     "cover_90": 0.9333333333333333,
+     "crps": 15.279906424969921,
+     "mae": 21.034040191270943,
+     "mean_actual": 33.0,
      "model_id": "pf-cfb",
      "model_role": "challenger",
-     "n": 134,
-     "n_games": 17,
+     "n": 45,
+     "n_games": 6,
      "outcome_type": "continuous_or_count",
-     "pit_var_ratio": 1.0142432791095997,
+     "pit_var_ratio": 0.7362943338294947,
      "primary_metric": "crps",
-     "rmse": 39.13707495950065
+     "rmse": 29.172373782346465
     }
    ],
    "outcome_type": "continuous_or_count",
@@ -354,41 +354,41 @@
    "family": "team_points",
    "models": [
     {
-     "bias": -0.8532093162929488,
+     "bias": -0.0914358363259464,
      "bias_ci95": [
-      -3.537486077002125,
-      2.256672538150274
+      -3.144471120757377,
+      2.637992802559428
      ],
-     "cover_50": 0.5454545454545454,
-     "cover_80": 0.8181818181818182,
-     "cover_90": 0.9772727272727273,
-     "crps": 5.921055018061881,
-     "mae": 8.347659517046711,
-     "mean_actual": 27.045454545454547,
+     "cover_50": 0.6153846153846154,
+     "cover_80": 0.9230769230769231,
+     "cover_90": 1.0,
+     "crps": 5.150147796860384,
+     "mae": 7.030315310369223,
+     "mean_actual": 25.96153846153846,
      "model_id": "pf-cfb",
      "model_role": "challenger",
-     "n": 44,
-     "n_games": 22,
+     "n": 26,
+     "n_games": 13,
      "outcome_type": "continuous_or_count",
-     "pit_var_ratio": 0.9083897628292813,
+     "pit_var_ratio": 0.7509915612439463,
      "primary_metric": "crps",
-     "rmse": 10.227316743967286
+     "rmse": 8.869512520308016
     },
     {
-     "bias": -0.6499999999999998,
+     "bias": 0.11538461538461593,
      "bias_ci95": [
-      -3.1331249999999997,
-      2.436306818181817
+      -2.7551923076923073,
+      2.89326923076923
      ],
-     "mae": 8.063636363636364,
-     "mean_actual": 27.045454545454547,
+     "mae": 6.83846153846154,
+     "mean_actual": 25.96153846153846,
      "model_id": "script-engine-scoring-baseline",
      "model_role": "incumbent",
-     "n": 44,
-     "n_games": 22,
+     "n": 26,
+     "n_games": 13,
      "outcome_type": "continuous_or_count",
      "primary_metric": "mae",
-     "rmse": 9.68482881061452
+     "rmse": 8.534950768187514
     }
    ],
    "outcome_type": "continuous_or_count",
@@ -396,23 +396,23 @@
     "ambiguous_keys": 0,
     "mae_diff": {
      "ci95": [
-      -0.4028548375148888,
-      0.964809072626115
+      -0.8668878541442198,
+      1.31865627582427
      ],
-     "mean_diff": 0.28402315341034856,
-     "n_clusters": 22,
-     "n_obs": 44,
-     "se": 0.35479525227797887,
-     "z": 0.8005269280994183
+     "mean_diff": 0.1918537719076838,
+     "n_clusters": 13,
+     "n_obs": 26,
+     "se": 0.5452891816672512,
+     "z": 0.3518385809912467
     },
-    "n": 44,
-    "n_games": 22,
+    "n": 26,
+    "n_games": 13,
     "primary_metric": "mae"
    },
    "scoring_version": "1.3.0"
   }
  ],
- "generated_utc": "2026-12-05T20:58:12Z",
+ "generated_utc": "2026-12-06T00:34:49Z",
  "notes": [
   "game_total and margin are SHADOW VALIDATION families; nothing here is an edge claim.",
   "incumbent = script-engine scoring baseline (mean only): paired comparison uses MAE."
@@ -423,46 +423,37 @@
   "challenger": {
    "fcs_game": {
     "False": {
-     "bias": -0.853,
-     "bias_ci95": [
-      -3.537,
-      2.257
-     ],
-     "mae": 8.348,
-     "n": 44
+     "bias": -0.091,
+     "mae": 7.03,
+     "n": 26,
+     "note": "n < 30: no interval"
     }
    },
    "qb_changed": {
     "False": {
-     "bias": -1.958,
-     "bias_ci95": [
-      -4.992,
-      0.991
-     ],
-     "mae": 7.817,
-     "n": 36
+     "bias": -0.324,
+     "mae": 6.408,
+     "n": 24,
+     "note": "n < 30: no interval"
     },
     "True": {
-     "bias": 4.117,
-     "mae": 10.738,
-     "n": 8,
+     "bias": 2.705,
+     "mae": 14.503,
+     "n": 2,
      "note": "n < 30: no interval"
     }
    },
    "qb_flag": {
     "QB_NOT_CONFIRMED": {
-     "bias": -1.363,
-     "bias_ci95": [
-      -4.61,
-      1.751
-     ],
-     "mae": 8.236,
-     "n": 37
+     "bias": 0.372,
+     "mae": 7.104,
+     "n": 24,
+     "note": "n < 30: no interval"
     },
     "QB_RECENT_CHANGE": {
-     "bias": 1.841,
-     "mae": 8.935,
-     "n": 7,
+     "bias": -5.651,
+     "mae": 6.148,
+     "n": 2,
      "note": "n < 30: no interval"
     }
    }
@@ -475,18 +466,15 @@
   "incumbent": {
    "qb_changed": {
     "False": {
-     "bias": -1.622,
-     "bias_ci95": [
-      -4.498,
-      1.593
-     ],
-     "mae": 7.622,
-     "n": 36
+     "bias": 0.004,
+     "mae": 6.521,
+     "n": 24,
+     "note": "n < 30: no interval"
     },
     "True": {
-     "bias": 3.725,
-     "mae": 10.05,
-     "n": 8,
+     "bias": 1.45,
+     "mae": 10.65,
+     "n": 2,
      "note": "n < 30: no interval"
     }
    }
@@ -494,12 +482,12 @@
  },
  "settlement": {
   "corrections": 321,
-  "settled": 23116,
+  "settled": 23132,
   "void": 174
  },
  "sport": "CFB",
  "window": {
   "days": 7,
-  "since_utc": "2026-11-28T20:58:12Z"
+  "since_utc": "2026-11-29T00:34:49Z"
  }
 }
